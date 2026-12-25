@@ -29,11 +29,15 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Campi di gioco scolpiti in ogni arena | fatti (0.13) |
 | Pila spiegata: ordine, effetti, bersagli con le frecce | fatta (0.12) |
 | Segnalini a numero, dorso ufficiale, colori del turno | fatti (0.11.1) |
+| Replay dei duelli negli specchi della libreria, mazzi nello scrigno | fatti (0.16) |
+| Coppia di mazzi della sfida sincronizzata con l'account | fatta (0.16) |
+| Carte da inclinare con il dito, menu più leggero sul telefono | fatti (0.16) |
 | Uso offline | da fare |
 
 ## Come si gioca
-- Dal Santuario premi «Duella»: scegli il tuo mazzo, quello dell'avversario (CPU) e la difficoltà. Poi scegli l'arena tra i cinque portali, o lascia che decida la sorte, ed entri.
-- «Mazzi» porta alla libreria: tocca un mazzo per aprirlo, giocarlo o modificarlo. Le carte di ogni mazzo si vedono a griglia o a elenco, e toccandone una si ingrandisce. Da lì «Cambia versione» sceglie un'altra illustrazione. «Carta in cima» sceglie quale carta si vede sul mazzo, sul tavolo e in libreria. «Impostazioni» porta al camino: tocca il tomo tra le fiamme.
+- Dal Santuario premi «Duella»: scegli il tuo mazzo, quello dell'avversario (CPU) e la difficoltà. Poi scegli l'arena tra gli otto portali, o lascia che decida la sorte, ed entri.
+- «Mazzi» porta allo scrigno: toccalo per aprirlo, poi tocca un mazzo per aprirlo, giocarlo o modificarlo. Le carte di ogni mazzo si vedono a griglia o a elenco, e toccandone una si ingrandisce: trascina il dito (o il mouse) per inclinarla. Da lì «Cambia versione» sceglie un'altra illustrazione. «Carta in cima» sceglie quale carta si vede sul mazzo, sul tavolo e nello scrigno. «Impostazioni» porta al camino: tocca il tomo tra le fiamme.
+- «Replay» porta alla libreria: ogni specchio è un duello giocato. Toccalo e premi «Guarda» per rivederlo, avanti e indietro. Restano gli ultimi 32 duelli, solo sul dispositivo dove li hai giocati; un duello interrotto chiudendo la pagina non si salva.
 - Durante il duello: «2x» raddoppia la velocità, «Cronologia» elenca le mosse turno per turno, «Musica ON/OFF» accende o spegne la musica, ⏮ e ⏭ cambiano brano. Il menu ☰ ha «Musica e volumi» (con il titolo e la barra per spostarsi nel brano), «Termina duello» e «Torna alla home».
 - Per avvicinarti al tavolo usa la rotella, due dita, il doppio tocco o i tasti + e −. Con il mouse, passa su una carta per leggerla in grande.
 - «Danno possibile», sul tavolo, dice quanto danno faresti attaccando in questo turno se l'avversario non bloccasse.
@@ -45,6 +49,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Account e dati
 - L'accesso usa lo stesso account di Duelist Lab 3D (Firebase). La registrazione libera non c'è: gli account li crea chi gestisce il progetto dalla console Firebase (Authentication → Users → Add user). Per impedirla anche fuori dal sito, in Authentication → Settings → User actions va tolta la spunta a «Enable create (sign-up)».
+- Con l'account si sincronizzano i mazzi, le versioni delle carte e i due mazzi scelti per la sfida: tra due dispositivi vale la scelta più recente. I replay restano sul dispositivo.
 - I mazzi stanno nella sezione `users/<id utente>/mlab`, separata dai dati di Duelist Lab.
 - Le password le gestisce Firebase: il sito non le salva e non sono in questo repository.
 - I valori `FIREBASE` nei file delle arene identificano il progetto e sono pubblici per natura: la protezione dei dati sta nelle regole di Firestore.

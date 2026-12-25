@@ -2,6 +2,17 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.16.0 · 2026-12-25
+- Nuova sezione Replay: ogni duello si registra da solo e si rivede dall'inizio alla fine, avanti e indietro per azioni o per turni. I duelli sono specchi stregati nella libreria; restano gli ultimi 32, sul dispositivo dove li hai giocati
+- I mazzi ora stanno in uno scrigno di legno, ferro e ossa: toccalo e si apre
+- La coppia di mazzi scelta per la sfida si sincronizza con l'account, come i mazzi
+- Le carte ingrandite si inclinano seguendo il dito o il mouse, con il riflesso che scorre
+- «Scambia»: la pietra del tavolo si spacca e si richiude, al posto del buco nero
+- Emblemi sopra i portali in rilievo, tutti in ottone; bottiglia di vino scuro sul tavolo
+- Schermata di caricamento: fiala con montatura in bronzo, vetro, vapore, bollicine e cerchio di rune. Più piccola sul telefono
+- Scelta dell'arena: tolto il cerchio che si allargava
+- Telefono: circa la metà degli oggetti da disegnare nel menu, ombre e riflessi ricalcolati meno spesso, tolto l'effetto a schermo più pesante. Chi vuole la grafica piena la trova in Impostazioni
+
 ## 0.15.1 · 2026-12-25
 - Tolti gli emblemi delle arene dal tavolo del menu: restano solo sopra i portali
 - Tolta la luce verde sotto le mani che reggono i mazzi
