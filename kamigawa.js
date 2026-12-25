@@ -464,6 +464,8 @@ const QS = new URLSearchParams(location.search); $('mNotte').textContent = MODO.
 for (const b of document.querySelectorAll('[data-arena]')) { b.setAttribute('aria-pressed', b.dataset.arena == window.ARENA); b.onclick = () => { if (b.dataset.arena != window.ARENA) location.replace('gioca.html?arena=' + b.dataset.arena); }; }
 if (QS.has('sala')) mazziPronti.then(() => apriMazzi()).catch(() => {}); if (QS.has('conto')) apriAccount();
 window.GIOCO = { modo, att: () => att, ST: () => ST, vive, snap: () => snap };
+/* è un gioco, non una pagina: tenendo premuto niente testo evidenziato né menu del browser (tranne nei campi di testo) */
+for (const n of ['selectstart', 'contextmenu', 'dragstart']) document.addEventListener(n, e => { if (!e.target.closest?.('input,textarea,select')) e.preventDefault(); });
 /* ---------- la sala dei mazzi ---------- */
 const simboli = s => { const f = document.createDocumentFragment(); for (const p of (s || '').split(/(\{[^}]+\}| \/\/ )/)) { if (!p) continue; if (p[0] == '{') { const i = el('img', 'sim'), k = p.slice(1, -1).replaceAll('/', ''); i.src = `https://svgs.scryfall.io/card-symbols/${k}.svg`; i.alt = p; i.loading = 'lazy'; f.append(i); } else f.append(p); } return f; };
 let avvT = 0; function avviso(t, fa) { const a = $('avviso'); a.replaceChildren(t); if (fa) { const b = el('button', '', fa[0]); b.onclick = () => { a.classList.remove('si'); fa[1](); }; a.append(b); } a.classList.add('si'); clearTimeout(avvT); avvT = setTimeout(() => a.classList.remove('si'), fa ? 6000 : 3400); }

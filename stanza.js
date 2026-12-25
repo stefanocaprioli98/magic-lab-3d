@@ -281,6 +281,8 @@ document.querySelectorAll('[data-g]').forEach(b => { b.onclick = () => { ricorda
 addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
 /* mentre si guarda la stanza si scarica già il motore di gioco */
 function prepara() { if (navigator.connection?.saveData) return; for (const f of ['motore.wasm.gz', 'indice.json.gz', PORTALI[sel].a + '.js']) { const l = document.createElement('link'); l.rel = 'prefetch'; l.href = f; document.head.append(l); } }
+/* è un gioco, non una pagina: tenendo premuto niente testo evidenziato né menu del browser (tranne nei campi di testo) */
+for (const n of ['selectstart', 'contextmenu', 'dragstart']) document.addEventListener(n, e => { if (!e.target.closest?.('input,textarea,select')) e.preventDefault(); });
 function inVerticale(a, p, m) { const P = sulCerchio(a, RAGGIO), d = new V3(-P.x, 0, 2.35 - P.z).normalize(); p.set(d.x * 6.3, 3.0, 2.35 + d.z * 6.3); m.set(P.x * 0.5, 1.55, (P.z + 2.35) * 0.5); }
 const liscia = k => k * k * (3 - 2 * k);
 function telecamera(dt, t) {

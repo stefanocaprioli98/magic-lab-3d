@@ -47,6 +47,7 @@ input,select,textarea{font:16px Georgia,serif;color:#efe6d2;background:#140a0d;b
 @media(orientation:landscape) and (max-height:500px){#fasi{min-height:38px}#dom{top:calc(max(12px,env(safe-area-inset-top)) + 46px)}}
 @media(orientation:landscape) and (max-width:800px){#fasi{top:calc(max(12px,env(safe-area-inset-top)) + 46px)}#dom{top:calc(max(12px,env(safe-area-inset-top)) + 90px)}}
 @media(orientation:portrait){#fasi{top:calc(max(12px,env(safe-area-inset-top)) + 52px);left:6px;right:6px;transform:none;padding:2px}#fasi span{flex:1 1 auto;padding:0 2px;font-size:12px}#log{top:calc(max(12px,env(safe-area-inset-top)) + 106px)}#dom{top:auto}}
+html,body,body *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}input,textarea,select{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}img{-webkit-user-drag:none}
 #carico{position:fixed;inset:0;display:grid;place-items:center;background:#150c0e;transition:opacity 1.2s;pointer-events:none;letter-spacing:.1em}</style></head><body>
 <canvas id="c" role="img" aria-label="Arena di Ravnica: tavolo di marmo su una terrazza sopra una città infinita al tramonto, sotto la pioggia"></canvas><div id="vig"></div>
 <button class="pv" id="opp"><b>20</b><span>Avversario<small></small></span></button><button class="pv" id="io"><b>20</b><span>Tu<small></small></span></button>
