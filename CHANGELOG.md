@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.15.1 · 2026-12-25
+- Tolti gli emblemi delle arene dal tavolo del menu: restano solo sopra i portali
+- Tolta la luce verde sotto le mani che reggono i mazzi
+
 ## 0.15.0 · 2026-12-25
 - Tre arene nuove, ognuna con campo scolpito, stendardi, creatura in volo e ambienti a scelta
   - Theros: terrazza di marmo sul mare, templi, un colosso e le costellazioni degli dei. Modalità «Nyx»
