@@ -2,6 +2,15 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.13.0 · 2026-12-25
+- Campi di gioco rifatti in tutte le arene, con rilievo, crepe, usura, materiali fotografici, cornice modellata e detriti attorno
+  - Ravnica: pavimento di marmo a ottagoni con listelli d'ottone e fregio di quadrilobi
+  - Innistrad: assi di quercia spaccate con fasce di ferro chiodate, artigliate e pietra ad archi gotici
+  - Zendikar: blocchi antichi con glifi a edro, muschio nelle fughe e pezzi mancanti
+  - Tarkir: colonne di basalto con la lava che pulsa nelle fughe e scaglie di drago sul bordo
+  - Kamigawa: lacca nera consumata fino al rosso, polvere e tarsie d'oro, bordo a reticolo
+- Innistrad: montagne con creste vere e boschi di abeti sullo sfondo
+
 ## 0.12.0 · 2026-12-25
 - La pila (l'equivalente delle catene) è spiegata in un riquadro: ogni effetto è numerato nell'ordine in cui si risolve, con chi l'ha giocato (blu tu, rosso l'avversario), se è una magia o un'abilità, cosa fa in breve e il bersaglio. Toccandolo si legge il testo della carta
 - Frecce dal tavolo ai bersagli, e quando un effetto si risolve o viene annullato resta scritto per un attimo
