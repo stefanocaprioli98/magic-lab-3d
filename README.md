@@ -16,10 +16,12 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Arene di Ravnica, Innistrad e Zendikar | fatte (0.3) |
 | Santuario: stanza del menu in 3D, con le opzioni | fatta (0.3) |
 | Arene di Kamigawa e Tarkir: tutti i portali aperti | fatte (0.4) |
+| Fasi del turno in vista, con guida | fatta (0.5) |
 | Audio, uso offline | da fare |
 
 ## Come si gioca
-- Dal Santuario scegli un portale e premi «Gioca»; mazzi e difficoltà si scelgono prima della partita.
+- Dal Santuario scegli un portale e premi «Duella». «Mazzi» mostra i due mazzi che si sfidano e permette di cambiarli.
+- La barra in alto mostra la fase del turno: toccala per la spiegazione.
 - Tocca una carta per vederla in grande e scegliere cosa farne, oppure trascinala sul tavolo. Quelle giocabili si illuminano.
 - Per i bersagli tocca la creatura o il riquadro del giocatore.
 - Il gioco salta i momenti in cui di solito non c'è nulla da fare; «Fermati a ogni passo», nel menu in alto a destra, li mostra tutti.

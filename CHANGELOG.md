@@ -2,6 +2,25 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.5.0 · 2026-12-25
+**Santuario**
+- Menu più semplice: Duella, Mazzi, Impostazioni. Tolto «A caso»
+- Toccando «Mazzi», o le due scatole sul tavolo, i mazzi si aprono a ventaglio e si vede chi si sfiderà
+- Da lì si legge la lista completa dei due mazzi, li si cambia, oppure si va a costruirne uno
+- In alto si vede se i mazzi sono sincronizzati con il proprio account
+- L'avversario a caso viene sorteggiato subito, così si sa contro chi si gioca
+
+**Partita**
+- Barra con le fasi del turno, accesa sulla fase in corso: dorata nel proprio turno, azzurra in quello avversario
+- Toccandola si apre una guida alle fasi, con i paragoni con Yu-Gi-Oh
+- I messaggi dicono in che fase si è e cosa si può fare
+
+**Fluidità sul telefono**
+- Ombre, riflessi e bagliori costano meno; texture più leggere in memoria
+- Effetti e immagini si preparano durante il caricamento, per evitare scatti quando compaiono
+- La risoluzione si adatta prima e il gioco ricorda quella adatta al dispositivo
+- La scena 3D si ferma mentre si costruisce un mazzo
+
 ## 0.4.0 · 2026-12-25
 **Arene**
 - Kamigawa, dal portale dell'Isola: città al neon sull'acqua, ciliegi, lanterne e carpe volanti. Le creature grosse richiamano un drago serpente attorno al torii
