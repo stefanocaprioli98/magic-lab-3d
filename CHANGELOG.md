@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.14.0 · 2026-12-25
+- Ambiente a scelta in ogni arena, dalla schermata «Duella» o dal menu ☰ durante la partita; ogni arena ricorda il suo
+  - Ora: tipica, giorno, tramonto, notte, mezzanotte, con sole, luna, stelle e luci coerenti
+  - Cielo: sereno o tempesta, con pioggia (neve a Tarkir), fulmini e tuoni
+  - Nebbia: nebbia o fitta, a banchi che scorrono
+  - Magia: calma o disturbo magico, con aurora, scintille e pietre che si sollevano
+
 ## 0.13.0 · 2026-12-25
 - Campi di gioco rifatti in tutte le arene, con rilievo, crepe, usura, materiali fotografici, cornice modellata e detriti attorno
   - Ravnica: pavimento di marmo a ottagoni con listelli d'ottone e fregio di quadrilobi
