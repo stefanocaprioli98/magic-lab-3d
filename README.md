@@ -10,14 +10,16 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 
 | Sezione | Stato |
 |---|---|
-| Partita completa nell'arena di Ravnica, tre difficoltà | fatta (0.1) |
+| Partita completa contro il computer, tre difficoltà | fatta (0.1) |
 | Sala dei mazzi: ricerca, costruzione, importazione, mazzo steso in 3D | fatta (0.2) |
 | Account con email: mazzi sincronizzati tra i dispositivi | fatto (0.2) |
-| Arene di Innistrad e Zendikar | grafica pronta, da collegare alla partita |
-| Stanza del menu in 3D | grafica pronta, da collegare |
-| Audio, impostazioni, uso offline | da fare |
+| Arene di Ravnica, Innistrad e Zendikar | fatte (0.3) |
+| Santuario: stanza del menu in 3D, con le opzioni | fatta (0.3) |
+| Altri piani per i portali ancora chiusi | da fare |
+| Audio, uso offline | da fare |
 
 ## Come si gioca
+- Dal Santuario scegli un portale e premi «Gioca»; mazzi e difficoltà si scelgono prima della partita.
 - Tocca una carta per vederla in grande e scegliere cosa farne, oppure trascinala sul tavolo. Quelle giocabili si illuminano.
 - Per i bersagli tocca la creatura o il riquadro del giocatore.
 - Il gioco salta i momenti in cui di solito non c'è nulla da fare; «Fermati a ogni passo», nel menu in alto a destra, li mostra tutti.
@@ -27,10 +29,11 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 - L'accesso usa lo stesso account di Duelist Lab 3D (Firebase). Chi non ce l'ha lo crea da «Accedi» → «Crea account».
 - I mazzi stanno nella sezione `users/<id utente>/mlab`, separata dai dati di Duelist Lab.
 - Le password le gestisce Firebase: il sito non le salva e non sono in questo repository.
-- I valori `FIREBASE` in `main.js` identificano il progetto e sono pubblici per natura: la protezione dei dati sta nelle regole di Firestore.
+- I valori `FIREBASE` nei file delle arene identificano il progetto e sono pubblici per natura: la protezione dei dati sta nelle regole di Firestore.
 
 ## Com'è fatto
-- `index.html`, `main.js`: gioco, arena, sala dei mazzi e account. JavaScript senza framework, [Three.js](https://threejs.org) 0.188.
+- `index.html`, `stanza.js`: il Santuario.
+- `gioca.html` con `ravnica.js`, `innistrad.js` o `zendikar.js`: la partita. Ogni file contiene un'arena più il gioco, la sala dei mazzi e l'account, uguali in tutte. JavaScript senza framework, [Three.js](https://threejs.org) 0.188.
 - `worker.js`, `motore.wasm.gz`: motore di regole [phase-rs](https://github.com/phase-rs/phase), in un processo separato.
 - `indice.json.gz`: archivio per la ricerca. `carte.bin`: dati delle carte per il motore, a blocchi; si aprono solo quelli dei mazzi in uso.
 - `mazzi.json`: mazzi pronti. `formato.json`: regole del Modern.

@@ -2,6 +2,22 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.3.0 · 2026-12-25
+**Santuario**
+- Il gioco si apre nella stanza del menu in 3D: ogni portale porta a un'arena, «A caso» sceglie per te
+- Portali aperti: Ravnica (Pianura), Innistrad (Palude) e Zendikar (Foresta); Isola e Montagna aspettano un nuovo piano
+- Opzioni: grafica automatica, alta o leggera; movimento completo o ridotto; account
+- Dal Santuario si apre anche la sala dei mazzi
+
+**Arene**
+- Si gioca anche a Innistrad e a Zendikar; l'arena si può cambiare pure dalla schermata di inizio partita
+- Innistrad: nebbia e spiriti a ogni turno, pipistrelli e fulmini quando arriva una creatura grossa
+- Zendikar: ogni terra giocata manda un'onda nell'erba e solleva i sassi, la prima fa emergere un'isola
+- Quando un giocatore scende a 5 vite l'arena cambia volto: luna di sangue, risveglio degli Eldrazi, notte su Ravnica. Si può fare anche a mano dal menu
+
+**Interfaccia**
+- Registro della partita più leggibile sugli sfondi chiari
+
 ## 0.2.0 · 2026-12-25
 **Mazzi**
 - Nuova sala dei mazzi: oltre 23.000 carte Modern da cercare per nome (anche in italiano), tipo o testo, con filtri per colore, tipo e costo
