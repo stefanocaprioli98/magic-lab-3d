@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.10.3 · 2026-12-25
+- Nel menu i due mazzi sono retti da mani di scheletro che sfondano la pietra del tavolo, con un teschio dagli occhi accesi ai piedi di ognuna
+
 ## 0.10.2 · 2026-12-25
 - La musica del menu parte quando la fiala del caricamento è piena, non più durante
 
