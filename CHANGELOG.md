@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.10.1 · 2026-12-25
+- I mazzi sul tavolo del menu poggiano su due piccoli leggii, inclinati verso chi guarda; toccandoli la telecamera li inquadra di fronte
+
 ## 0.10.0 · 2026-12-25
 **Duello, nuove indicazioni**
 - Contatore Storm: quante magie sono state lanciate nel turno; il numero cresce e si accende a ogni magia

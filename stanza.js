@@ -140,10 +140,13 @@ PORTALI.forEach((P, i) => { const a = -PI / 2 + (i - 2) * 0.52, x = Math.cos(a) 
 const cuoio = pietra('brown_leather', 0.9, 0.9), rrect = (w, h, r) => { const s = new T.Shape(), x = -w / 2, y = -h / 2; s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.absarc(x + w - r, y + r, r, -PI / 2, 0); s.lineTo(x + w, y + h - r); s.absarc(x + w - r, y + h - r, r, 0, PI / 2); s.lineTo(x + r, y + h); s.absarc(x + r, y + h - r, r, PI / 2, PI); s.lineTo(x, y + r); s.absarc(x + r, y + r, r, PI, PI * 1.5); return s; };
 const EX = (s, d, b = 0.012) => new T.ExtrudeGeometry(s, { depth: d, bevelEnabled: true, bevelSize: b, bevelThickness: b, bevelSegments: 3 });
 function cornice(w, h, sp) { const s = rrect(w, h, 0.05); s.holes.push(rrect(w - sp * 2, h - sp * 2, 0.035)); return EX(s, 0.022, 0.006); }
-/* due mazzi distesi sul tavolo: una pila di carte vere (tante quante ne ha il mazzo) e in cima quella scelta */
-const SPES = 0.0025, geoCarta = (() => { const g = new T.ExtrudeGeometry(rrect(0.755, 1.045, 0.035), { depth: SPES * 0.8, bevelEnabled: false, curveSegments: 3 }); g.rotateX(-PI / 2); return g; })();
+/* due mazzi rialzati sul tavolo: una pila di carte vere (tante quante ne ha il mazzo) e in cima quella scelta */
+const INCL = 0.5, SPES = 0.0025, geoCarta = (() => { const g = new T.ExtrudeGeometry(rrect(0.755, 1.045, 0.035), { depth: SPES * 0.8, bevelEnabled: false, curveSegments: 3 }); g.rotateX(-PI / 2); return g; })();
 const box = (x, ry) => {
-  const g = new T.Group(); g.position.set(x, TOP + 0.004, 0.08); g.scale.setScalar(0.6); g.rotation.y = ry; tav.add(g);
+  /* leggio: piede tornito e piano inclinato verso chi guarda, con un bordo che regge le carte */
+  const l = new T.Group(); l.position.set(x, TOP, 0.08); l.rotation.y = ry; tav.add(l); M(lathe([[0.001, 0], [0.17, 0], [0.175, 0.018], [0.13, 0.034], [0.05, 0.05], [0.034, 0.085], [0.055, 0.115], [0.036, 0.145], [0.06, 0.2], [0.001, 0.2]], 28), oro, l, 0, 0, 0);
+  const pi = new T.Group(); pi.position.y = 0.215; pi.rotation.x = INCL; l.add(pi); M(new T.BoxGeometry(0.4, 0.018, 0.56), ferro, pi, 0, -0.01, 0); M(new T.BoxGeometry(0.3, 0.07, 0.016), oro, pi, 0, 0.014, 0.326); M(new T.BoxGeometry(0.3, 0.014, 0.07), oro, pi, 0, -0.014, 0.295); for (const s of [-1, 1]) M(new T.SphereGeometry(0.019, 12, 8), oro, pi, s * 0.15, 0.05, 0.326);
+  const g = new T.Group(); g.scale.setScalar(0.6); pi.add(g);
   const n = 100, pila = new T.InstancedMesh(geoCarta, new T.MeshStandardMaterial({ roughness: 0.7 }), n), d = new T.Object3D(), c = new T.Color(); let seme = x > 0 ? 7 : 3; const caso = () => (seme = seme * 16807 % 2147483647) / 2147483647 - 0.5;
   for (let i = 0; i < n; i++) { d.position.set(caso() * 0.014, 0.001 + i * SPES, caso() * 0.014); d.rotation.y = caso() * 0.022; d.updateMatrix(); pila.setMatrixAt(i, d.matrix); pila.setColorAt(i, c.set('#cbbfa6').multiplyScalar(0.4 + (caso() + 0.5) * 0.6)); } pila.castShadow = pila.receiveShadow = true; pila.frustumCulled = false; g.add(pila);
   const cg = new T.ShapeGeometry(rrect(0.755, 1.045, 0.035)), p = cg.attributes.position, u = cg.attributes.uv; for (let i = 0; i < p.count; i++) u.setXY(i, p.getX(i) / 0.755 + 0.5, p.getY(i) / 1.045 + 0.5);
@@ -151,7 +154,7 @@ const box = (x, ry) => {
   const t = M(new T.BoxGeometry(1.18, 0.6, 1.6), new T.MeshBasicMaterial({ visible: false }), g, 0, 0.2, 0); t.castShadow = t.receiveShadow = false; k.userData = { pila, tocco: t, su: 0 };
   k.userData.quante = q => { pila.count = Math.max(1, Math.min(n, q)); k.userData.y = 0.001 + pila.count * SPES + 0.002; k.position.y = k.userData.y; }; k.userData.quante(60); return k;
 };
-const carte = [box(-0.34, 0.07), box(0.34, -0.07)];
+const carte = [box(-0.36, 0.1), box(0.36, -0.1)];
 ///cards/collection', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ identifiers: [{ name: "Phlage, Titan of Fire's Fury" }, { name: 'Murktide Regent' }] }) }).then(r => r.json()).then(d => d.data.forEach((c, i) => new T.TextureLoader().setCrossOrigin('anonymous').load(c.image_uris.large, t => { t.colorSpace = T.SRGBColorSpace; t.anisotropy = 16; const m = carte[i].material; m.map = t; m.color.set('#fff'); m.emissive.set('#fff'); m.emissiveMap = t; m.emissiveIntensity = 0.16; m.needsUpdate = true; }))).catch(() => {});
 
 /* ---------- fuoco ---------- */
@@ -514,7 +517,7 @@ $('scNuovo').onclick = () => verso('sala'); $('conto').onclick = $('stato').oncl
 /* dove sta la telecamera in ogni punto */
 const dLib = (g, x, y, z, v) => g.localToWorld(v.set(x, y, z));
 function punto(p, m) { const tv = Math.tan(cam.fov * PI / 360), th = tv * cam.aspect, basso = Math.min(0.3, 150 / H);
-  if (vista == 1) { const d = max(0.68 / th, 0.47 / (tv * (1 - basso))), z = 2.43 + (basso * 0.82 - 0.02) * d * tv; p.set(0, 1.28 + d * 0.97, z + d * 0.24); m.set(0, 1.28, z); }
+  if (vista == 1) { const d = max(0.68 / th, 0.47 / (tv * (1 - basso))), u = (basso * 0.82 - 0.02) * d * tv, s = Math.sin(INCL - 0.06), c = Math.cos(INCL - 0.06), y = TOP + 0.3 - u * s, z = 2.44 + u * c; p.set(0, y + d * c, z + d * s); m.set(0, y, z); }
   else if (vista == 7) { const d = Math.min(8.6, max(1.75 / th, 2.9 / (tv * (1 - basso * 0.5)))); p.copy(sulCerchio(giroA, RAGGIO - d, 2.2)); m.copy(sulCerchio(giroA, RAGGIO, 2.25 - basso * d * tv * 0.55)); }
   else if (vista == 2 || (vista == 3 && !SCELTO)) { const d = Math.min(7.2, max(1.72 / th, 2.6 / (tv * (1 - basso * 0.3)))) * (spinta ? 0.4 : 1), y = 2.45 - (vert ? 0.15 : basso * 1.2); dLib(LIB, 0, y + 0.25, 0.8 + d, p); dLib(LIB, 0, y, 0.8, m); }
   else if (vista == 3) { const g = SCELTO.casa, d = max(0.62 / th, 0.62 / (tv * (1 - basso))) * (spinta ? 0.55 : 1), y = g.y + 0.52 - basso * d * tv; dLib(LIB, g.x * 0.9, y + 0.14, LZ + 1.1 + d, p); dLib(LIB, g.x, y, LZ + 1.0, m); }
