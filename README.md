@@ -40,7 +40,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 - «Decidi tu» lascia una scelta al computer.
 
 ## Account e dati
-- L'accesso usa lo stesso account di Duelist Lab 3D (Firebase). Chi non ce l'ha lo crea da «Accedi» → «Crea account».
+- L'accesso usa lo stesso account di Duelist Lab 3D (Firebase). La registrazione libera non c'è: gli account li crea chi gestisce il progetto dalla console Firebase (Authentication → Users → Add user). Per impedirla anche fuori dal sito, in Authentication → Settings → User actions va tolta la spunta a «Enable create (sign-up)».
 - I mazzi stanno nella sezione `users/<id utente>/mlab`, separata dai dati di Duelist Lab.
 - Le password le gestisce Firebase: il sito non le salva e non sono in questo repository.
 - I valori `FIREBASE` nei file delle arene identificano il progetto e sono pubblici per natura: la protezione dei dati sta nelle regole di Firestore.

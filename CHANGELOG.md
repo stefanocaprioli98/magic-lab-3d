@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.12.0 · 2026-12-25
+- La pila (l'equivalente delle catene) è spiegata in un riquadro: ogni effetto è numerato nell'ordine in cui si risolve, con chi l'ha giocato (blu tu, rosso l'avversario), se è una magia o un'abilità, cosa fa in breve e il bersaglio. Toccandolo si legge il testo della carta
+- Frecce dal tavolo ai bersagli, e quando un effetto si risolve o viene annullato resta scritto per un attimo
+- Mani di scheletro nuove, con le ossa modellate una per una; i teschi non ci sono più
+- Solo chi gestisce il sito crea gli account: tolto «Crea account»
+
 ## 0.11.1 · 2026-12-25
 - Colori del turno: blu quando tocca a te, rossi quando tocca all'avversario, su barra delle fasi, messaggi, vite e bordo dello schermo
 - I segnalini sono numeri: x1, x2, x3 (i +1/+1 e −1/−1 restano scritti, con la quantità). Gli oggetti 3D non ci sono più
