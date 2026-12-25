@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.16.2 · 2026-12-25
+- Scrigno dei mazzi spostato contro la parete, tra i portali e il camino: il tavolo non lo copre più. Inquadratura più larga, si vede intero
+- Le impostazioni sono scritte sulle pagine del libro aperto e si toccano lì; un tocco fuori dal libro lo richiude
+
 ## 0.16.1 · 2026-12-25
 - Scrigno dei mazzi: via tutte le ossa. Ora è di legno scuro con volute in ferro battuto, serratura con linguetta che si alza e fodera di cuoio trapuntato
 - Libreria dei replay rifatta: legno intagliato, colonne tortili, trafori e cimasa gotica, libri rilegati con titoli in oro, e fra i libri un tomo aperto, globo, clessidra, fiale, pergamene, sfera, candela e calamaio
