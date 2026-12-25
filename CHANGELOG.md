@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.9.1 · 2026-12-25
+- I mazzi sul tavolo del menu sono grandi circa la metà e più sottili; dall'alto la telecamera si avvicina di più
+
 ## 0.9.0 · 2026-12-25
 - Nel menu i due mazzi sono distesi sul tavolo, come pile di carte vere: l'altezza dipende da quante carte hanno
 - Toccando un mazzo la telecamera ci scivola sopra e li mostra dall'alto; toccando fuori torna indietro
