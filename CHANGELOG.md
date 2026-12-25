@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.16.1 · 2026-12-25
+- Scrigno dei mazzi: via tutte le ossa. Ora è di legno scuro con volute in ferro battuto, serratura con linguetta che si alza e fodera di cuoio trapuntato
+- Libreria dei replay rifatta: legno intagliato, colonne tortili, trafori e cimasa gotica, libri rilegati con titoli in oro, e fra i libri un tomo aperto, globo, clessidra, fiale, pergamene, sfera, candela e calamaio
+- Emblemi delle arene più piccoli, scolpiti in rilievo nella pietra dei portali, in oro vecchio
+
 ## 0.16.0 · 2026-12-25
 - Nuova sezione Replay: ogni duello si registra da solo e si rivede dall'inizio alla fine, avanti e indietro per azioni o per turni. I duelli sono specchi stregati nella libreria; restano gli ultimi 32, sul dispositivo dove li hai giocati
 - I mazzi ora stanno in uno scrigno di legno, ferro e ossa: toccalo e si apre
