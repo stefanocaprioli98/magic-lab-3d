@@ -20,7 +20,8 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Audio, uso offline | da fare |
 
 ## Come si gioca
-- Dal Santuario scegli un portale e premi «Duella». «Mazzi» mostra i due mazzi che si sfidano e permette di cambiarli.
+- Dal Santuario scegli un portale e premi «Duella». Si scende al tavolo della sfida, con i due mazzi e la difficoltà, e «Duella» fa partire la partita.
+- «Mazzi» porta alla libreria: tocca un mazzo per aprirlo, giocarlo o modificarlo. «Impostazioni» porta al camino: tocca il tomo tra le fiamme.
 - La barra in alto mostra la fase del turno: toccala per la spiegazione.
 - Tocca una carta per vederla in grande e scegliere cosa farne, oppure trascinala sul tavolo. Quelle giocabili si illuminano.
 - Per i bersagli tocca la creatura o il riquadro del giocatore.

@@ -2,6 +2,17 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.6.0 · 2026-12-25
+**Il Santuario si esplora**
+- Ogni tasto sposta la telecamera in un punto della stanza, con partenza e arrivo morbidi
+- «Mazzi» si gira verso la libreria: ogni mazzo, tuo o pronto, è una scatola con la carta di copertina e la targhetta. Toccandola esce dallo scaffale, si apre e la vista zooma; da lì si gioca, si guardano le carte o si modifica
+- «Impostazioni» si gira verso il camino acceso: un tomo antico con l'ingranaggio in copertina brucia tra le fiamme; toccandolo esce dal fuoco, si apre e mostra le impostazioni
+- Fiamme volumetriche nel camino e nei bracieri
+- Nuova luce in tutta la stanza: quella del fuoco e dei portali rimbalza colorata su muri e oggetti, gli angoli si scuriscono e su PC i bracieri proiettano ombre in movimento. Sui dispositivi lenti si spegne da sola
+- «Duella» scende al tavolo della sfida, dove ora si sceglie anche la difficoltà; poi si entra nel portale e la partita parte da sola
+- L'account porta la vista verso il forziere
+- Il tasto «indietro» del telefono torna al punto precedente
+
 ## 0.5.1 · 2026-12-25
 **Santuario**
 - Account in alto a destra: email in parte nascosta (per esempio `ma***@esempio.com`) e sotto lo stato, con una spunta verde quando i mazzi sono sincronizzati
