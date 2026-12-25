@@ -9,8 +9,8 @@ const $ = i => document.getElementById(i), PI = Math.PI, V3 = T.Vector3;
 const url = n => 'assets/' + n;
 const fermo = matchMedia('(prefers-reduced-motion: reduce)').matches || localStorage.getItem('mlab-calmo') == 'true', GRAF = (localStorage.getItem('mlab-grafica') || '').replaceAll('"', ''), mobile = matchMedia('(pointer:coarse)').matches;
 const PORTALI = [
-  { n: 'Ravnica', a: 'ravnica', f: 'pianura', c: '#ffd98a', m: 0 }, { n: 'Isola', f: 'isola', c: '#4fb2ff', m: 1 }, { n: 'Innistrad', a: 'innistrad', f: 'palude', c: '#a77bff', m: 2 },
-  { n: 'Montagna', f: 'montagna', c: '#ff5a24', m: 3 }, { n: 'Zendikar', a: 'zendikar', f: 'foresta', c: '#7ddc4a', m: 4 }];
+  { n: 'Ravnica', a: 'ravnica', f: 'pianura', c: '#ffd98a', m: 0 }, { n: 'Kamigawa', a: 'kamigawa', f: 'isola', c: '#4fb2ff', m: 1 }, { n: 'Innistrad', a: 'innistrad', f: 'palude', c: '#a77bff', m: 2 },
+  { n: 'Tarkir', a: 'tarkir', f: 'montagna', c: '#ff5a24', m: 3 }, { n: 'Zendikar', a: 'zendikar', f: 'foresta', c: '#7ddc4a', m: 4 }];
 const RAGGIO = 8.7, PASSO = 0.49, ang = i => (i - 2) * PASSO, sulCerchio = (a, r, y = 0) => new V3(Math.sin(a) * r, y, -Math.cos(a) * r);
 let sel = Math.max(0, PORTALI.findIndex(p => p.a == (localStorage.getItem('mlab-arena') || '"ravnica"').replaceAll('"', ''))); const act = [0, 0, 0, 0, 0]; act[sel] = 1;
 

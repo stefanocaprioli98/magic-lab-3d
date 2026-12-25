@@ -2,6 +2,16 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.4.0 · 2026-12-25
+**Arene**
+- Kamigawa, dal portale dell'Isola: città al neon sull'acqua, ciliegi, lanterne e carpe volanti. Le creature grosse richiamano un drago serpente attorno al torii
+- Tarkir, dal portale della Montagna: valle di lava tra montagne innevate, vulcano, monasteri e draghi in volo. Le creature grosse fanno passare un drago che sputa fuoco sul tavolo
+- A 5 vite Kamigawa va in blackout e appare un kami volpe; a Tarkir il vulcano erutta
+- Chi muore si scioglie in petali a Kamigawa e brucia in cenere a Tarkir
+
+**Santuario**
+- Tutti e cinque i portali sono aperti
+
 ## 0.3.0 · 2026-12-25
 **Santuario**
 - Il gioco si apre nella stanza del menu in 3D: ogni portale porta a un'arena, «A caso» sceglie per te

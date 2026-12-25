@@ -4,9 +4,11 @@
   Ravnica: horse_statue_01, gothic_statue, street_lamp_01; grey_cartago_02, stone_tile_wall, sandstone_brick_wall_01, medieval_blocks_03, castle_wall_slates, slab_tiles, grey_roof_01.
   Innistrad: large_iron_gate, gothic_statue, street_lamp_01, Lantern_01, rusted_spade_01, dry_branches_medium_01, shrub_02, rock_moss_set_01, street_rat, concrete_cat_statue; mud_forest, grey_roof_01, dark_wooden_planks, mossy_rock, bark_brown_02, medieval_blocks_03, castle_wall_slates.
   Zendikar: quiver_tree_02, pachira_aquatica_01, anthurium_botany_01, calathea_orbifolia_01, weed_plant_02, fern_02, rock_moss_set_01; rock_face_03, rocky_terrain_02, red_sandstone_tiles, seaside_rock.
+  Kamigawa: castle_wall_slates, stone_tile_wall, medieval_blocks_03, grey_roof_01, dark_wooden_planks, bark_brown_02.
+  Tarkir: rock_moss_set_01; rock_face_03, seaside_rock, mossy_rock, slab_tiles, medieval_blocks_03, castle_wall_slates, grey_roof_01, dark_wooden_planks.
 - Teschio di Innistrad: "Skull" di Vladimir Petkovic (Khronos glTF Sample Assets), CC0 1.0, versione alleggerita.
 - Three.js 0.188.0, licenza MIT. Carattere Cinzel, licenza OFL.
-- Città, cattedrale, isole, edri, creature, cieli ed effetti: codice nostro. I sigilli e gli emblemi sono disegnati da noi, non sono quelli ufficiali.
+- Città, cattedrale, montagne, draghi, isole, edri, creature, cieli ed effetti: codice nostro. I sigilli e gli emblemi sono disegnati da noi, non sono quelli ufficiali.
 - Carte: immagini da Scryfall, (c) Wizards of the Coast. Progetto non ufficiale.
 - Regole di Magic: motore phase-rs (https://github.com/phase-rs/phase), doppia licenza MIT / Apache-2.0. Qui è usato con licenza MIT, riportata sotto; il lavoratore è stato adattato per caricare il motore dal file locale.
 - Accesso e sincronizzazione: Firebase JS SDK 10.14.1, licenza Apache-2.0 (lib/firebase/LEGGIMI.txt).

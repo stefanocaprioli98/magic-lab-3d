@@ -15,7 +15,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Account con email: mazzi sincronizzati tra i dispositivi | fatto (0.2) |
 | Arene di Ravnica, Innistrad e Zendikar | fatte (0.3) |
 | Santuario: stanza del menu in 3D, con le opzioni | fatta (0.3) |
-| Altri piani per i portali ancora chiusi | da fare |
+| Arene di Kamigawa e Tarkir: tutti i portali aperti | fatte (0.4) |
 | Audio, uso offline | da fare |
 
 ## Come si gioca
@@ -33,7 +33,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Com'è fatto
 - `index.html`, `stanza.js`: il Santuario.
-- `gioca.html` con `ravnica.js`, `innistrad.js` o `zendikar.js`: la partita. Ogni file contiene un'arena più il gioco, la sala dei mazzi e l'account, uguali in tutte. JavaScript senza framework, [Three.js](https://threejs.org) 0.188.
+- `gioca.html` con `ravnica.js`, `kamigawa.js`, `innistrad.js`, `tarkir.js` o `zendikar.js`: la partita. Ogni file contiene un'arena più il gioco, la sala dei mazzi e l'account, uguali in tutte. JavaScript senza framework, [Three.js](https://threejs.org) 0.188.
 - `worker.js`, `motore.wasm.gz`: motore di regole [phase-rs](https://github.com/phase-rs/phase), in un processo separato.
 - `indice.json.gz`: archivio per la ricerca. `carte.bin`: dati delle carte per il motore, a blocchi; si aprono solo quelli dei mazzi in uso.
 - `mazzi.json`: mazzi pronti. `formato.json`: regole del Modern.
