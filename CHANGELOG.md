@@ -2,6 +2,18 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.8.0 · 2026-12-25
+**Musica e suoni**
+- Il menu ha la sua musica, «The Menu of Shadows»: alla fine sfuma, resta qualche secondo di silenzio e riparte
+- Uscendo da un duello la musica del menu torna con un breve ritardo e una dissolvenza; passando tra menu ed editor dei mazzi continua da dov'era
+- Effetti sonori per pescare, giocare terre e magie, attaccare, bloccare, subire danni, distruggere creature, segnalini, turni, vittoria e sconfitta, e per tasti e portali del menu
+- Nelle impostazioni tre volumi: suoni di gioco, musica del menu, musica dei combattimenti. In duello sono nel menu ☰, alla voce «Volumi»
+
+**Duello**
+- I segnalini sono oggetti 3D sulla carta, con il numero accanto: cristalli per le cariche, gettoni per +1/+1 e −1/−1, clessidre per il tempo
+- I nomi delle fasi sono in inglese: Untap, Upkeep, Draw, Main 1, Combat, Main 2, End step. La guida resta in italiano
+- «Lascia risolvere» è più grande e pulsa quando il gioco aspetta una risposta
+
 ## 0.7.0 · 2026-12-25
 **Dalla home al duello**
 - «Duella» fa scegliere prima i mazzi e la difficoltà, poi chiede quale arena: i portali vengono in primo piano, si scorrono e ci si entra con una nuova animazione
