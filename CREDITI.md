@@ -10,7 +10,7 @@
   Amonkhet: concrete_cat_statue; rock_face_03, medieval_blocks_03, red_sandstone_tiles.
   New Phyrexia: gothic_statue; rock_face_03.
 - Teschio di Innistrad e del tavolo del menu: "Skull" di Vladimir Petkovic (Khronos glTF Sample Assets), CC0 1.0, versione alleggerita.
-- Three.js 0.188.0, licenza MIT. Carattere Cinzel, licenza OFL.
+- Three.js 0.188.0, licenza MIT. Caratteri Cinzel, UnifrakturCook e Almendra, licenza OFL.
 - Città, cattedrale, montagne, draghi, isole, edri, creature, cieli ed effetti: codice nostro. I sigilli e gli emblemi sono disegnati da noi, non sono quelli ufficiali.
 - Carte: immagini da Scryfall, (c) Wizards of the Coast. Progetto non ufficiale.
 - Regole di Magic: motore phase-rs (https://github.com/phase-rs/phase), doppia licenza MIT / Apache-2.0. Qui è usato con licenza MIT, riportata sotto; il lavoratore è stato adattato per caricare il motore dal file locale.

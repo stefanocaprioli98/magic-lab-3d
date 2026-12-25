@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.16.3 · 2026-12-25
+- Scrigno dei mazzi più piccolo, in proporzione con la stanza
+- Impostazioni nel libro scritte con caratteri da manoscritto: gotico per i titoli, calligrafico per le voci
+- In duello, a ogni cambio di turno compare al centro «Il tuo turno» in blu o «Turno dell'avversario» in rosso
+
 ## 0.16.2 · 2026-12-25
 - Scrigno dei mazzi spostato contro la parete, tra i portali e il camino: il tavolo non lo copre più. Inquadratura più larga, si vede intero
 - Le impostazioni sono scritte sulle pagine del libro aperto e si toccano lì; un tocco fuori dal libro lo richiude
