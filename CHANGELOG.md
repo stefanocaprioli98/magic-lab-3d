@@ -2,6 +2,28 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.7.0 · 2026-12-25
+**Dalla home al duello**
+- «Duella» fa scegliere prima i mazzi e la difficoltà, poi chiede quale arena: i portali vengono in primo piano, si scorrono e ci si entra con una nuova animazione
+- «Decide la sorte» fa correre lo sguardo tra i cinque portali e si ferma su uno
+- L'avversario è indicato come «Avversario (CPU)»
+
+**Duello**
+- Ritmo più lento e leggibile, con il tasto «2x» per andare veloci
+- La mossa dell'avversario compare in primo piano: carta, azione e bersaglio
+- «Mulligan» e «Tieni» al centro dello schermo, con la spiegazione
+- Su PC le carte in mano si vedono intere
+- Zoom sul tavolo: rotella, due dita, doppio tocco o tasti + e −. Trascinando ci si sposta
+- Passando il cursore su una carta la si vede in grande, con i suoi modificatori
+- Segnalini sulle carte (+1/+1, Carica, Tempo…), abilità ottenute e forza attuale
+- Punti vita più grandi, con la variazione che vola via e l'avviso sotto i 5
+- Tasti «Cronologia» (divisa per turni, con le carte da toccare) e «Musica ON/OFF»: un brano diverso per arena, generato dal browser
+- «Termina duello» e «Torna alla home» nel menu. A fine partita, accanto a «Rivincita» e «Cambia mazzo», c'è «Abbandona», che riporta alla home
+
+**Carte e mazzi**
+- «Cambia versione»: si sceglie l'illustrazione tra le stampe esistenti. La scelta resta salvata e segue l'account
+- I tasti griglia ed elenco sono più piccoli e discreti
+
 ## 0.6.3 · 2026-12-25
 **Costruzione dei mazzi**
 - Aprendo un mazzo si vedono le sue carte a griglia, divise per tipo e con il numero di copie, riserva compresa

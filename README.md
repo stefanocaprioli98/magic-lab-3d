@@ -17,11 +17,16 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Santuario: stanza del menu in 3D, con le opzioni | fatta (0.3) |
 | Arene di Kamigawa e Tarkir: tutti i portali aperti | fatte (0.4) |
 | Fasi del turno in vista, con guida | fatta (0.5) |
-| Audio, uso offline | da fare |
+| Scelta dell'arena dopo i mazzi, con animazione d'ingresso | fatta (0.7) |
+| Duello leggibile: ritmo lento e 2x, zoom, segnalini, cronologia, musica | fatto (0.7) |
+| Versioni alternative delle carte | fatte (0.7) |
+| Effetti sonori, uso offline | da fare |
 
 ## Come si gioca
-- Dal Santuario scegli un portale e premi «Duella». Si scende al tavolo della sfida, con i due mazzi e la difficoltà, e «Duella» fa partire la partita.
-- «Mazzi» porta alla libreria: tocca un mazzo per aprirlo, giocarlo o modificarlo. Le carte di ogni mazzo si vedono a griglia o a elenco, e toccandone una si ingrandisce. «Impostazioni» porta al camino: tocca il tomo tra le fiamme.
+- Dal Santuario premi «Duella»: scegli il tuo mazzo, quello dell'avversario (CPU) e la difficoltà. Poi scegli l'arena tra i cinque portali, o lascia che decida la sorte, ed entri.
+- «Mazzi» porta alla libreria: tocca un mazzo per aprirlo, giocarlo o modificarlo. Le carte di ogni mazzo si vedono a griglia o a elenco, e toccandone una si ingrandisce. Da lì «Cambia versione» sceglie un'altra illustrazione. «Impostazioni» porta al camino: tocca il tomo tra le fiamme.
+- Durante il duello: «2x» raddoppia la velocità, «Cronologia» elenca le mosse turno per turno, «Musica ON/OFF» accende o spegne la musica. Il menu ☰ ha «Termina duello» e «Torna alla home».
+- Per avvicinarti al tavolo usa la rotella, due dita, il doppio tocco o i tasti + e −. Con il mouse, passa su una carta per leggerla in grande.
 - La barra in alto mostra la fase del turno: toccala per la spiegazione.
 - Tocca una carta per vederla in grande e scegliere cosa farne, oppure trascinala sul tavolo. Quelle giocabili si illuminano.
 - Per i bersagli tocca la creatura o il riquadro del giocatore.
