@@ -6,6 +6,8 @@
 - Città, ponti, dirigibili, drago, pioggia, cielo ed effetti: codice nostro. I sigilli delle gilde sono disegnati da noi, non sono quelli ufficiali.
 - Carte: immagini da Scryfall, (c) Wizards of the Coast. Progetto non ufficiale.
 - Regole di Magic: motore phase-rs (https://github.com/phase-rs/phase), doppia licenza MIT / Apache-2.0. Qui è usato con licenza MIT, riportata sotto; il lavoratore è stato adattato per caricare il motore dal file locale.
+- Accesso e sincronizzazione: Firebase JS SDK 10.14.1, licenza Apache-2.0 (lib/firebase/LEGGIMI.txt).
+- Mazzi pronti del metagioco: liste raccolte dal progetto phase-rs da MTGGoldfish.
 
 ## phase-rs: avviso
 phase.rs

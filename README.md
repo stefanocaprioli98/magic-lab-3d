@@ -1,20 +1,51 @@
 # Magic Lab 3D
 
-Simulatore di Magic in 3D, formato Modern, contro il computer. Si gioca nel browser, da PC e da telefono, in verticale e in orizzontale:
+Simulatore di Magic in 3D, formato **Modern**, contro il computer. Si gioca nel browser, da PC e da telefono, in verticale e in orizzontale:
 
 **https://stefanocaprioli98.github.io/magic-lab-3d/**
 
-## Cosa c'è
-- Partita completa a Ravnica con due mazzi pronti, Boros e Golgari.
-- Tre livelli di difficoltà.
+Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 
-## In arrivo
-Costruzione dei mazzi, altre arene, menu, audio.
+## Cosa c'è
+
+| Sezione | Stato |
+|---|---|
+| Partita completa nell'arena di Ravnica, tre difficoltà | fatta (0.1) |
+| Sala dei mazzi: ricerca, costruzione, importazione, mazzo steso in 3D | fatta (0.2) |
+| Account con email: mazzi sincronizzati tra i dispositivi | fatto (0.2) |
+| Arene di Innistrad e Zendikar | grafica pronta, da collegare alla partita |
+| Stanza del menu in 3D | grafica pronta, da collegare |
+| Audio, impostazioni, uso offline | da fare |
+
+## Come si gioca
+- Tocca una carta per vederla in grande e scegliere cosa farne, oppure trascinala sul tavolo. Quelle giocabili si illuminano.
+- Per i bersagli tocca la creatura o il riquadro del giocatore.
+- Il gioco salta i momenti in cui di solito non c'è nulla da fare; «Fermati a ogni passo», nel menu in alto a destra, li mostra tutti.
+- «Decidi tu» lascia una scelta al computer.
+
+## Account e dati
+- L'accesso usa lo stesso account di Duelist Lab 3D (Firebase). Chi non ce l'ha lo crea da «Accedi» → «Crea account».
+- I mazzi stanno nella sezione `users/<id utente>/mlab`, separata dai dati di Duelist Lab.
+- Le password le gestisce Firebase: il sito non le salva e non sono in questo repository.
+- I valori `FIREBASE` in `main.js` identificano il progetto e sono pubblici per natura: la protezione dei dati sta nelle regole di Firestore.
+
+## Com'è fatto
+- `index.html`, `main.js`: gioco, arena, sala dei mazzi e account. JavaScript senza framework, [Three.js](https://threejs.org) 0.188.
+- `worker.js`, `motore.wasm.gz`: motore di regole [phase-rs](https://github.com/phase-rs/phase), in un processo separato.
+- `indice.json.gz`: archivio per la ricerca. `carte.bin`: dati delle carte per il motore, a blocchi; si aprono solo quelli dei mazzi in uso.
+- `mazzi.json`: mazzi pronti. `formato.json`: regole del Modern.
+- `lib/`: Three.js e Firebase in locale. `assets/`: modelli e texture.
+
+## Limiti noti
+- Circa una carta Modern su dieci ha effetti che il motore non copre del tutto: nella sala dei mazzi è segnata «Incompleta».
+- Il computer gioca peggio con i mazzi combo.
+- La riserva si costruisce e si salva, ma le partite sono singole.
+- Le carte sono in inglese. Serve internet per le loro immagini.
 
 ## Provarlo in locale
-Serve un server locale, per esempio `python -m http.server`, e poi http://localhost:8000. Serve internet per le immagini delle carte.
+`python -m http.server`, poi http://localhost:8000.
 
 ## Crediti
-Vedi [CREDITI.md](CREDITI.md). Regole: motore [phase-rs](https://github.com/phase-rs/phase) (MIT / Apache-2.0).
+Vedi [CREDITI.md](CREDITI.md).
 
-Progetto amatoriale non ufficiale, non approvato né sostenuto da Wizards of the Coast. Magic: The Gathering e le immagini delle carte sono (c) Wizards of the Coast.
+Progetto amatoriale non ufficiale, non approvato né sostenuto da Wizards of the Coast. Magic: The Gathering e le immagini delle carte sono © Wizards of the Coast. Immagini e ricerca da [Scryfall](https://scryfall.com).
