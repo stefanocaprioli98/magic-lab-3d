@@ -39,9 +39,11 @@ html,body,body *{-webkit-user-select:none;user-select:none;-webkit-touch-callout
 @media(max-height:480px){#arDom{top:8px;font-size:20px}#arInfo{display:none}#arNome{font-size:22px}.ar button{min-height:36px;font-size:24px;padding:0 0 4px}}
 @media(prefers-reduced-motion:reduce){#arDom{animation:none}}
 .come{align-self:center;display:flex;justify-content:flex-end;gap:4px;width:min(1100px,100%);height:0;position:relative;z-index:1}.come button{flex:none;width:34px;height:34px;min-height:0;padding:0;font:17px/1 Georgia,serif;letter-spacing:0;background:none;border-color:transparent;color:#d9ccb0;opacity:.55}.come button:hover,.come button:focus-visible{opacity:1}.come button[aria-pressed=true]{background:none;border-color:#c39a5870;opacity:.85}@media(pointer:coarse){.come button{width:40px;height:40px;margin-top:-8px}}@media(max-width:480px){#carta .fila button{padding-inline:11px;font-size:13px}}
+
+h1 small{display:block;margin-top:3px;font:14px/1.2 Georgia,serif;letter-spacing:.03em;color:#d9c79c;text-shadow:0 0 8px #000,0 1px 3px #000}@media(orientation:portrait){h1 small{font-size:12px}}
 </style></head><body>
 <canvas id="c" role="img" aria-label="Sala gotica con cinque portali, uno per colore di mana, e un tavolo di pietra con due mazzi"></canvas>
-<h1>Magic Lab 3D</h1><div id="piano" aria-live="polite"></div><div id="msg" aria-live="polite"></div>
+<h1>Magic Lab 3D<small>versione 0.8.1</small></h1><div id="piano" aria-live="polite"></div><div id="msg" aria-live="polite"></div>
 <button id="stato" aria-live="polite"><b></b><span><i aria-hidden="true"></i><em></em></span></button>
 <nav><button class="p" id="gioca">Duella</button><button id="deck">Mazzi</button><button id="opz">Impostazioni</button></nav>
 <section id="sfida" aria-label="La sfida"><div class="vs"><button id="sf-io"><small>Tu</small><b></b><em></em></button><span>contro</span><button id="sf-lui"><small>Avversario (CPU)</small><b></b><em></em></button></div><div class="fila"><button data-torna>← Indietro</button><button id="sfLiv"></button><button class="p" id="sfDuella">Scegli l’arena →</button></div></section>

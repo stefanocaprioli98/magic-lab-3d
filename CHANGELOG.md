@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.8.1 · 2026-12-25
+- «Danno possibile» sul tavolo: nel tuo turno somma la forza delle creature che possono attaccare, cioè stappate e senza debolezza da evocazione (o con rapidità). Mentre scegli gli attaccanti mostra il danno scelto, dopo i blocchi quello che passa, e segnala quando sarebbe letale
+- Il numero di versione compare sotto il titolo, nella home
+
 ## 0.8.0 · 2026-12-25
 **Musica e suoni**
 - Il menu ha la sua musica, «The Menu of Shadows»: alla fine sfuma, resta qualche secondo di silenzio e riparte
