@@ -21,6 +21,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Duello leggibile: ritmo lento e 2x, zoom, segnalini, cronologia, musica | fatto (0.7) |
 | Versioni alternative delle carte | fatte (0.7) |
 | Musica del menu, effetti sonori e tre volumi | fatti (0.8) |
+| Cinque brani nei duelli, avanti e indietro; scambio dei mazzi con le mani di scheletro | fatti (0.11) |
 | Mazzi distesi sul tavolo del menu, visti dall'alto, con la carta in cima a scelta | fatti (0.9) |
 | Storm, mana per colore, pila numerata, luce della priorità, avvisi delle abilità innescate, varco dell'esilio | fatti (0.10) |
 | Segnalini in 3D sulle carte | fatti (0.8) |
@@ -29,7 +30,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 ## Come si gioca
 - Dal Santuario premi «Duella»: scegli il tuo mazzo, quello dell'avversario (CPU) e la difficoltà. Poi scegli l'arena tra i cinque portali, o lascia che decida la sorte, ed entri.
 - «Mazzi» porta alla libreria: tocca un mazzo per aprirlo, giocarlo o modificarlo. Le carte di ogni mazzo si vedono a griglia o a elenco, e toccandone una si ingrandisce. Da lì «Cambia versione» sceglie un'altra illustrazione. «Carta in cima» sceglie quale carta si vede sul mazzo, sul tavolo e in libreria. «Impostazioni» porta al camino: tocca il tomo tra le fiamme.
-- Durante il duello: «2x» raddoppia la velocità, «Cronologia» elenca le mosse turno per turno, «Musica ON/OFF» accende o spegne la musica. Il menu ☰ ha «Volumi», «Termina duello» e «Torna alla home».
+- Durante il duello: «2x» raddoppia la velocità, «Cronologia» elenca le mosse turno per turno, «Musica ON/OFF» accende o spegne la musica, ⏮ e ⏭ cambiano brano. Il menu ☰ ha «Musica e volumi» (con il titolo e la barra per spostarsi nel brano), «Termina duello» e «Torna alla home».
 - Per avvicinarti al tavolo usa la rotella, due dita, il doppio tocco o i tasti + e −. Con il mouse, passa su una carta per leggerla in grande.
 - «Danno possibile», sul tavolo, dice quanto danno faresti attaccando in questo turno se l'avversario non bloccasse.
 - La barra in alto mostra la fase del turno, con il nome inglese: toccala per la spiegazione.

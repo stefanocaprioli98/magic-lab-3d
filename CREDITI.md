@@ -81,4 +81,5 @@ SOFTWARE.
 
 ## Musica
 - «The Menu of Shadows» (`assets/musica/menu.mp3`): brano dell'autore del progetto, creato con Suno.
-- Musica dei duelli ed effetti sonori: generati dal browser, senza file esterni.
+- Musica dei duelli: «The Omen of Steel», «The Clash of Iron and Shadow», «The Weight of Silence», «The Charge of the Unbroken», «Ritual of the Stone Hall» (`assets/musica/duello-1…5.mp3`): brani dell'autore del progetto, creati con Suno.
+- Effetti sonori: generati dal browser, senza file esterni.

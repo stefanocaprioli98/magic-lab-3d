@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.11.0 · 2026-12-25
+- Musica dei duelli: cinque brani al posto di quella composta dal browser. Durante la partita ⏮ e ⏭ cambiano brano; da ☰ «Musica e volumi» si vede il titolo e ci si sposta dentro il brano
+- Nella sfida il tasto «Scambia» inverte i due mazzi: le mani di scheletro li stringono, sprofondano nel tavolo e riemergono con l'altro
+- I mazzi sul tavolo del menu sono più piccoli
+
 ## 0.10.3 · 2026-12-25
 - Nel menu i due mazzi sono retti da mani di scheletro che sfondano la pietra del tavolo, con un teschio dagli occhi accesi ai piedi di ognuna
 
