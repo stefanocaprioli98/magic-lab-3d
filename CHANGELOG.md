@@ -2,6 +2,16 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.6.3 · 2026-12-25
+**Costruzione dei mazzi**
+- Aprendo un mazzo si vedono le sue carte a griglia, divise per tipo e con il numero di copie, riserva compresa
+- Il catalogo con tutte le carte del Modern compare solo premendo «Aggiungi carte»
+- Sul telefono si passa tra griglia, elenco e aggiunta con tre tasti
+- Le carte ripetute in più righe ora stanno insieme, con il totale delle copie
+
+**Caricamento**
+- Il liquido della fiala e la percentuale vanno insieme: al 50% la fiala è piena a metà
+
 ## 0.6.2 · 2026-12-25
 **Importare i mazzi**
 - Oltre a incollare il testo, si può scegliere un file: `.txt`, `.json`, `.dek` di Magic Online o `.csv`
