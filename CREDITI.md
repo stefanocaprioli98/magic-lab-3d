@@ -6,6 +6,9 @@
   Zendikar: quiver_tree_02, pachira_aquatica_01, anthurium_botany_01, calathea_orbifolia_01, weed_plant_02, fern_02, rock_moss_set_01; rock_face_03, rocky_terrain_02, red_sandstone_tiles, seaside_rock.
   Kamigawa: castle_wall_slates, stone_tile_wall, medieval_blocks_03, grey_roof_01, dark_wooden_planks, bark_brown_02.
   Tarkir: rock_moss_set_01; rock_face_03, seaside_rock, mossy_rock, slab_tiles, medieval_blocks_03, castle_wall_slates, grey_roof_01, dark_wooden_planks.
+  Theros: gothic_statue, horse_statue_01, shrub_02; rock_face_03, slab_tiles, medieval_blocks_03, seaside_rock, grey_roof_01, dark_wooden_planks.
+  Amonkhet: concrete_cat_statue; rock_face_03, medieval_blocks_03, red_sandstone_tiles.
+  New Phyrexia: gothic_statue; rock_face_03.
 - Teschio di Innistrad e del tavolo del menu: "Skull" di Vladimir Petkovic (Khronos glTF Sample Assets), CC0 1.0, versione alleggerita.
 - Three.js 0.188.0, licenza MIT. Carattere Cinzel, licenza OFL.
 - Città, cattedrale, montagne, draghi, isole, edri, creature, cieli ed effetti: codice nostro. I sigilli e gli emblemi sono disegnati da noi, non sono quelli ufficiali.

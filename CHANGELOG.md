@@ -2,6 +2,14 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.15.0 · 2026-12-25
+- Tre arene nuove, ognuna con campo scolpito, stendardi, creatura in volo e ambienti a scelta
+  - Theros: terrazza di marmo sul mare, templi, un colosso e le costellazioni degli dei. Modalità «Nyx»
+  - Amonkhet: deserto, fiume, piramidi, glifi luminosi e il secondo sole fra due corna giganti. Modalità «Ora della Devastazione»; la tempesta è di sabbia
+  - New Phyrexia: piastre di porcellana, tendini rossi e un lago d'olio nero fra guglie d'osso. Modalità «Compimento»
+- Il menu ha otto portali: Ravnica, Tarkir, Zendikar, Innistrad, Theros, Amonkhet, Kamigawa e New Phyrexia
+- L'ambiente dell'arena si sceglie anche davanti ai portali, prima di entrare
+
 ## 0.14.0 · 2026-12-25
 - Ambiente a scelta in ogni arena, dalla schermata «Duella» o dal menu ☰ durante la partita; ogni arena ricorda il suo
   - Ora: tipica, giorno, tramonto, notte, mezzanotte, con sole, luna, stelle e luci coerenti

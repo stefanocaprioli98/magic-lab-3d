@@ -25,6 +25,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Mazzi distesi sul tavolo del menu, visti dall'alto, con la carta in cima a scelta | fatti (0.9) |
 | Storm, mana per colore, pila numerata, luce della priorità, avvisi delle abilità innescate, varco dell'esilio | fatti (0.10) |
 | Ambiente a scelta: ora, cielo, nebbia, magia | fatto (0.14) |
+| Arene di Theros, Amonkhet e New Phyrexia, menu con otto portali | fatte (0.15) |
 | Campi di gioco scolpiti in ogni arena | fatti (0.13) |
 | Pila spiegata: ordine, effetti, bersagli con le frecce | fatta (0.12) |
 | Segnalini a numero, dorso ufficiale, colori del turno | fatti (0.11.1) |
@@ -50,7 +51,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Com'è fatto
 - `index.html`, `stanza.js`: il Santuario.
-- `gioca.html` con `ravnica.js`, `kamigawa.js`, `innistrad.js`, `tarkir.js` o `zendikar.js`: la partita. Ogni file contiene un'arena più il gioco, la sala dei mazzi e l'account, uguali in tutte. JavaScript senza framework, [Three.js](https://threejs.org) 0.188.
+- `gioca.html` con `ravnica.js`, `kamigawa.js`, `innistrad.js`, `tarkir.js`, `zendikar.js`, `theros.js`, `amonkhet.js` o `phyrexia.js`: la partita. Ogni file contiene un'arena più il gioco, la sala dei mazzi e l'account, uguali in tutte. JavaScript senza framework, [Three.js](https://threejs.org) 0.188.
 - `worker.js`, `motore.wasm.gz`: motore di regole [phase-rs](https://github.com/phase-rs/phase), in un processo separato.
 - `indice.json.gz`: archivio per la ricerca. `carte.bin`: dati delle carte per il motore, a blocchi; si aprono solo quelli dei mazzi in uso.
 - `mazzi.json`: mazzi pronti. `formato.json`: regole del Modern.
