@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.11.1 · 2026-12-25
+- Colori del turno: blu quando tocca a te, rossi quando tocca all'avversario, su barra delle fasi, messaggi, vite e bordo dello schermo
+- I segnalini sono numeri: x1, x2, x3 (i +1/+1 e −1/−1 restano scritti, con la quantità). Gli oggetti 3D non ci sono più
+- Mazzo e carte coperte hanno il dorso ufficiale di Magic, da Scryfall; senza rete resta quello disegnato dell'arena
+
 ## 0.11.0 · 2026-12-25
 - Musica dei duelli: cinque brani al posto di quella composta dal browser. Durante la partita ⏮ e ⏭ cambiano brano; da ☰ «Musica e volumi» si vede il titolo e ci si sposta dentro il brano
 - Nella sfida il tasto «Scambia» inverte i due mazzi: le mani di scheletro li stringono, sprofondano nel tavolo e riemergono con l'altro

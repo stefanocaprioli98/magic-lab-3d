@@ -24,7 +24,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Cinque brani nei duelli, avanti e indietro; scambio dei mazzi con le mani di scheletro | fatti (0.11) |
 | Mazzi distesi sul tavolo del menu, visti dall'alto, con la carta in cima a scelta | fatti (0.9) |
 | Storm, mana per colore, pila numerata, luce della priorità, avvisi delle abilità innescate, varco dell'esilio | fatti (0.10) |
-| Segnalini in 3D sulle carte | fatti (0.8) |
+| Segnalini a numero, dorso ufficiale, colori del turno | fatti (0.11.1) |
 | Uso offline | da fare |
 
 ## Come si gioca
