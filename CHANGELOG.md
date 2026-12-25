@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.9.0 · 2026-12-25
+- Nel menu i due mazzi sono distesi sul tavolo, come pile di carte vere: l'altezza dipende da quante carte hanno
+- Toccando un mazzo la telecamera ci scivola sopra e li mostra dall'alto; toccando fuori torna indietro
+- La carta in cima si sceglie: apri il mazzo, «Carta in cima», poi tocca quella che vuoi. Vale anche sulla scatola in libreria e viaggia con l'account
+
 ## 0.8.1 · 2026-12-25
 - «Danno possibile» sul tavolo: nel tuo turno somma la forza delle creature che possono attaccare, cioè stappate e senza debolezza da evocazione (o con rapidità). Mentre scegli gli attaccanti mostra il danno scelto, dopo i blocchi quello che passa, e segnala quando sarebbe letale
 - Il numero di versione compare sotto il titolo, nella home
