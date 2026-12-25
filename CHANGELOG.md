@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.6.2 · 2026-12-25
+**Importare i mazzi**
+- Oltre a incollare il testo, si può scegliere un file: `.txt`, `.json`, `.dek` di Magic Online o `.csv`
+- Il mazzo prende il nome dal file o da quello scritto al suo interno; la riserva viene riconosciuta e le carte in «maybeboard» si saltano
+- Nella libreria il tasto si chiama «Crea o importa»
+
 ## 0.6.1 · 2026-12-25
 **Mazzi, camino e caricamento**
 - Caricamento: una fiala di etere si riempie man mano che la stanza o l'arena si carica, dal fondo all'orlo, con la percentuale

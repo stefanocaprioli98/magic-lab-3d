@@ -11,7 +11,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Sezione | Stato |
 |---|---|
 | Partita completa contro il computer, tre difficoltà | fatta (0.1) |
-| Sala dei mazzi: ricerca, costruzione, importazione, mazzo steso in 3D | fatta (0.2) |
+| Sala dei mazzi: ricerca, costruzione, importazione da testo o file (.txt, .json, .dek, .csv), mazzo steso in 3D | fatta (0.2) |
 | Account con email: mazzi sincronizzati tra i dispositivi | fatto (0.2) |
 | Arene di Ravnica, Innistrad e Zendikar | fatte (0.3) |
 | Santuario: stanza del menu in 3D, con le opzioni | fatta (0.3) |
