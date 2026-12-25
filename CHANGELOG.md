@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.10.2 · 2026-12-25
+- La musica del menu parte quando la fiala del caricamento è piena, non più durante
+
 ## 0.10.1 · 2026-12-25
 - I mazzi sul tavolo del menu poggiano su due piccoli leggii, inclinati verso chi guarda; toccandoli la telecamera li inquadra di fronte
 
