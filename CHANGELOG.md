@@ -2,6 +2,20 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.10.0 · 2026-12-25
+**Duello, nuove indicazioni**
+- Contatore Storm: quante magie sono state lanciate nel turno; il numero cresce e si accende a ogni magia
+- Mana diviso per colore: quello che puoi ancora produrre, quello appena usato e quello rimasto in riserva
+- La pila è in verticale e numerata: davanti la 1°, che si risolve per prima. Le abilità hanno il bordo viola
+- Luce verde accanto alla tua vita quando puoi rispondere; l'avversario pulsa in blu quando tocca a lui
+- Avvisi per le abilità innescate: toccandoli si aprono con carta, testo e bersagli
+
+**Duello, animazioni**
+- Esilio: un varco si apre sotto la carta e la risucchia, con un suono suo
+- Lampo quando una carta si TAPpa, si STAPpa o viene lanciata; le terre si materializzano; le magie che si risolvono si scaricano sul campo; i bloccanti hanno il bordo azzurro
+- L'avversario pesca dal suo mazzo
+- I mazzi sono più sottili e calano carta per carta; sotto le 10 carte compare il numero
+
 ## 0.9.1 · 2026-12-25
 - I mazzi sul tavolo del menu sono grandi circa la metà e più sottili; dall'alto la telecamera si avvicina di più
 

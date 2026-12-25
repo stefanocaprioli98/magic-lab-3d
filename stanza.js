@@ -395,6 +395,7 @@ const SUONI = {
   blocco() { [523, 1397, 2217, 3135, 4310].forEach((f, i) => tono(f, f * 0.985, 0.55 - i * 0.07, 0.07, { tipo: i % 2 ? 'square' : 'triangle' })); soffio(5200, 2400, 0.14, 0.24); tono(130, 65, 0.2, 0.3); },
   colpo(k) { tono(170, 36, 0.38, 0.55 * k); soffio(1700, 180, 0.24, 0.5 * k, { tipo: 'lowpass' }); soffio(3600, 1300, 0.07, 0.24 * k); },
   scarica(k) { for (let i = 0; i < 6; i++) soffio(5200 - i * 500, 900, 0.05 + Math.random() * 0.06, 0.32 * k, { t: i * 0.045 + Math.random() * 0.02, q: 2 }); tono(1500, 110, 0.36, 0.1 * k, { tipo: 'sawtooth' }); },
+  esilio() { soffio(300, 2600, 0.55, 0.2, { att: 0.2 }); soffio(2600, 200, 0.6, 0.16, { att: 0.05 }); tono(660, 165, 1, 0.12, { tipo: 'sine' }); tono(664, 164, 1, 0.1, { tipo: 'sine' }); },
   morte() { soffio(3200, 160, 0.95, 0.27, { att: 0.05 }); tono(220, 55, 0.95, 0.2, { tipo: 'triangle' }); tono(233, 57, 0.95, 0.12, { tipo: 'triangle' }); },
   cura() { accordo([523, 659, 784, 1047], 0.09, 1, 0.075); },
   segno() { tono(880, 1320, 0.16, 0.09, { tipo: 'triangle' }); tono(1760, 1760, 0.4, 0.035, { t: 0.08 }); },

@@ -22,6 +22,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Versioni alternative delle carte | fatte (0.7) |
 | Musica del menu, effetti sonori e tre volumi | fatti (0.8) |
 | Mazzi distesi sul tavolo del menu, visti dall'alto, con la carta in cima a scelta | fatti (0.9) |
+| Storm, mana per colore, pila numerata, luce della priorità, avvisi delle abilità innescate, varco dell'esilio | fatti (0.10) |
 | Segnalini in 3D sulle carte | fatti (0.8) |
 | Uso offline | da fare |
 
