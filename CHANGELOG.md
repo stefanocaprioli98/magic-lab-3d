@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.5.1 · 2026-12-25
+**Santuario**
+- Account in alto a destra: email in parte nascosta (per esempio `ma***@esempio.com`) e sotto lo stato, con una spunta verde quando i mazzi sono sincronizzati
+- Sul telefono in verticale il titolo passa a sinistra, per lasciare spazio all'account
+
 ## 0.5.0 · 2026-12-25
 **Santuario**
 - Menu più semplice: Duella, Mazzi, Impostazioni. Tolto «A caso»
