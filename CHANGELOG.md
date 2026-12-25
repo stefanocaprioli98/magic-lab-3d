@@ -4,7 +4,7 @@ Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
 ## 0.6.1 · 2026-12-25
 **Mazzi, camino e caricamento**
-- Caricamento: una fiala di etere si riempie man mano che la stanza o l'arena si carica
+- Caricamento: una fiala di etere si riempie man mano che la stanza o l'arena si carica, dal fondo all'orlo, con la percentuale
 - Aprendo un mazzo, dalla sfida o dalla libreria, si sceglie tra griglia ed elenco delle carte; la scelta viene ricordata
 - Toccando una carta la si vede grande, con frecce o scorrimento per passare alle altre e «Gira» per quelle a due facce
 - Le carte nella libreria non diventano più bianche per la troppa luce
