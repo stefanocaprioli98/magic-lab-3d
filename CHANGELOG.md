@@ -2,6 +2,14 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.6.1 · 2026-12-25
+**Mazzi, camino e caricamento**
+- Caricamento: una fiala di etere si riempie man mano che la stanza o l'arena si carica
+- Aprendo un mazzo, dalla sfida o dalla libreria, si sceglie tra griglia ed elenco delle carte; la scelta viene ricordata
+- Toccando una carta la si vede grande, con frecce o scorrimento per passare alle altre e «Gira» per quelle a due facce
+- Le carte nella libreria non diventano più bianche per la troppa luce
+- Il tomo è appoggiato su un letto di carboni ardenti: cuoio consumato, ingranaggio impresso in oro sulla copertina, pagine annerite dal fuoco
+
 ## 0.6.0 · 2026-12-25
 **Il Santuario si esplora**
 - Ogni tasto sposta la telecamera in un punto della stanza, con partenza e arrivo morbidi
