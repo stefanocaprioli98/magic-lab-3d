@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.19.1 · 2026-12-26
+- Finestre: la telecamera si mette di fronte e avanza dritta verso il vetro, non arriva più di lato. Al ritorno arretra allo stesso modo
+- Luna rifatta: crateri a rilievo, mari scuri al loro posto, raggiere e un alone più naturale tra le nubi
+- Molte meno particelle nella stanza: ne resta qualcuna, piccola, nel raggio di luna
+
 ## 0.19.0 · 2026-12-26
 - «Scegli l'arena»: dal tavolo la telecamera sale e va in avanti, dritta verso la galleria, senza più tornare indietro
 - Finestre: sparito il disco di pietra che si vedeva fuori e i cerchi sfocati davanti alla telecamera
