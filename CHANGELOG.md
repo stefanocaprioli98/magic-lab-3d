@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.17.0 · 2026-12-26
+- La stanza è ora la cima di una torre: la volta è crollata e dal buco un raggio di luna scende sul tavolo e sui due mazzi. La prima volta che si apre si parte guardando la luna
+- Due finestre gotiche danno sulla notte: monti innevati sopra un mare di nebbia
+- I portali non sono più nella stanza: davanti c'è una sola galleria buia, con due torce
+- Scelti i mazzi, la telecamera percorre la galleria e arriva nella sala degli otto portali, dove si sceglie l'arena. Un tocco durante il cammino lo accelera
+
 ## 0.16.3 · 2026-12-25
 - Scrigno dei mazzi più piccolo, in proporzione con la stanza
 - Impostazioni nel libro scritte con caratteri da manoscritto: gotico per i titoli, calligrafico per le voci

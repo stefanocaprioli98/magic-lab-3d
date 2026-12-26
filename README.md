@@ -26,6 +26,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Storm, mana per colore, pila numerata, luce della priorità, avvisi delle abilità innescate, varco dell'esilio | fatti (0.10) |
 | Ambiente a scelta: ora, cielo, nebbia, magia | fatto (0.14) |
 | Arene di Theros, Amonkhet e New Phyrexia, menu con otto portali | fatte (0.15) |
+| Santuario in cima alla torre: luna, finestre, galleria e sala dei portali | fatto (0.17) |
 | Campi di gioco scolpiti in ogni arena | fatti (0.13) |
 | Pila spiegata: ordine, effetti, bersagli con le frecce | fatta (0.12) |
 | Segnalini a numero, dorso ufficiale, colori del turno | fatti (0.11.1) |
@@ -35,7 +36,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Uso offline | da fare |
 
 ## Come si gioca
-- Dal Santuario premi «Duella»: scegli il tuo mazzo, quello dell'avversario (CPU) e la difficoltà. Poi scegli l'arena tra gli otto portali, o lascia che decida la sorte, ed entri.
+- Dal Santuario premi «Duella»: scegli il tuo mazzo, quello dell'avversario (CPU) e la difficoltà. Poi percorri la galleria fino alla sala degli otto portali (un tocco accelera il cammino) e scegli l'arena, o lascia che decida la sorte, ed entri.
 - «Mazzi» porta allo scrigno: toccalo per aprirlo, poi tocca un mazzo per aprirlo, giocarlo o modificarlo. Le carte di ogni mazzo si vedono a griglia o a elenco, e toccandone una si ingrandisce: trascina il dito (o il mouse) per inclinarla. Da lì «Cambia versione» sceglie un'altra illustrazione. «Carta in cima» sceglie quale carta si vede sul mazzo, sul tavolo e nello scrigno. «Impostazioni» porta al camino: tocca il tomo tra le fiamme.
 - «Replay» porta alla libreria: ogni specchio è un duello giocato. Toccalo e premi «Guarda» per rivederlo, avanti e indietro. Restano gli ultimi 32 duelli, solo sul dispositivo dove li hai giocati; un duello interrotto chiudendo la pagina non si salva.
 - Durante il duello: «2x» raddoppia la velocità, «Cronologia» elenca le mosse turno per turno, «Musica ON/OFF» accende o spegne la musica, ⏮ e ⏭ cambiano brano. Il menu ☰ ha «Musica e volumi» (con il titolo e la barra per spostarsi nel brano), «Termina duello» e «Torna alla home».
