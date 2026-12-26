@@ -2,6 +2,14 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.19.0 · 2026-12-26
+- «Scegli l'arena»: dal tavolo la telecamera sale e va in avanti, dritta verso la galleria, senza più tornare indietro
+- Finestre: sparito il disco di pietra che si vedeva fuori e i cerchi sfocati davanti alla telecamera
+- Castello, cappella e villaggio hanno vere finestre illuminate, con il chiarore sulla neve e un leggero tremolio. Tolte le lanterne nel bosco
+- Fumo che sale dai camini e piega col vento. Affacciandosi la vista si avvicina un po' al paesaggio
+- Più leggero da disegnare, nella stanza e nei duelli. Sul telefono, se non si tocca nulla per qualche secondo, il gioco scende a 30 fotogrammi al secondo per scaldare meno
+- Toccando il numero di versione nel menu si vedono i fotogrammi al secondo, anche in duello
+
 ## 0.18.0 · 2026-12-26
 - Toccando una finestra ci si affaccia sulla notte: montagne innevate, nebbia nella valle, neve che scende e vento. Trascinando ci si guarda intorno
 - Fuori, a sinistra, un castello con poche finestre accese; a destra una cappella sulla rupe e un villaggio lontano; ogni tanto una fila di lanterne attraversa il bosco

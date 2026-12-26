@@ -28,6 +28,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Arene di Theros, Amonkhet e New Phyrexia, menu con otto portali | fatte (0.15) |
 | Santuario in cima alla torre: luna, finestre, galleria e sala dei portali | fatto (0.17) |
 | Affacciarsi alle finestre: monti, castello, villaggio e neve | fatto (0.18) |
+| Luci vere e camini fuori dalle finestre, disegno più leggero, contatore dei fotogrammi | fatto (0.19) |
 | Campi di gioco scolpiti in ogni arena | fatti (0.13) |
 | Pila spiegata: ordine, effetti, bersagli con le frecce | fatta (0.12) |
 | Segnalini a numero, dorso ufficiale, colori del turno | fatti (0.11.1) |
