@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.19.5 · 2026-12-26
+- Il contatore dei fotogrammi al secondo sta in alto a destra
+
 ## 0.19.4 · 2026-12-26
 - Stanza più leggera sul telefono: teste di leone, candelabri, statue e rocce in versione ridotta, meno banchi di foschia sovrapposti, riflesso del pavimento senza oggetti minuscoli. Con la grafica «Alta» resta tutto com'era
 - Nel menu il risparmio a 30 fotogrammi parte dopo 12 secondi senza tocchi, non più dopo 3 e mezzo
