@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.19.4 · 2026-12-26
+- Stanza più leggera sul telefono: teste di leone, candelabri, statue e rocce in versione ridotta, meno banchi di foschia sovrapposti, riflesso del pavimento senza oggetti minuscoli. Con la grafica «Alta» resta tutto com'era
+- Nel menu il risparmio a 30 fotogrammi parte dopo 12 secondi senza tocchi, non più dopo 3 e mezzo
+
 ## 0.19.3 · 2026-12-26
 - Impostazioni: il contatore dei fotogrammi al secondo si accende e si spegne, e vale anche nei duelli
 - Movimenti più leggeri sul telefono: mentre la telecamera si sposta la stanza si disegna a risoluzione più bassa e torna nitida poco prima dell'arrivo
