@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.19.3 · 2026-12-26
+- Impostazioni: il contatore dei fotogrammi al secondo si accende e si spegne, e vale anche nei duelli
+- Movimenti più leggeri sul telefono: mentre la telecamera si sposta la stanza si disegna a risoluzione più bassa e torna nitida poco prima dell'arrivo
+- Stanza e arene: i vertici ripetuti si calcolano una volta sola, con la stessa identica immagine; sul telefono il pavimento non riflette più gli oggetti già coperti dal tavolo
+
 ## 0.19.2 · 2026-12-26
 - Stanza più fluida: niente più blocco la prima volta che si aprono Mazzi, Replay e Impostazioni. Tutto si prepara durante il caricamento
 - Le copertine dei mazzi si caricano in anticipo e una alla volta, mai mentre la telecamera si muove
