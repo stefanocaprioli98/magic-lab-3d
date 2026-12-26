@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.18.0 · 2026-12-26
+- Toccando una finestra ci si affaccia sulla notte: montagne innevate, nebbia nella valle, neve che scende e vento. Trascinando ci si guarda intorno
+- Fuori, a sinistra, un castello con poche finestre accese; a destra una cappella sulla rupe e un villaggio lontano; ogni tanto una fila di lanterne attraversa il bosco
+- «Scegli l'arena»: la telecamera prima si stacca dai mazzi e mostra la stanza, poi entra nella galleria
+
 ## 0.17.1 · 2026-12-26
 - Scelta dei mazzi: inquadratura più lontana, si vede anche il tavolo attorno
 

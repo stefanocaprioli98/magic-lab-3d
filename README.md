@@ -27,6 +27,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Ambiente a scelta: ora, cielo, nebbia, magia | fatto (0.14) |
 | Arene di Theros, Amonkhet e New Phyrexia, menu con otto portali | fatte (0.15) |
 | Santuario in cima alla torre: luna, finestre, galleria e sala dei portali | fatto (0.17) |
+| Affacciarsi alle finestre: monti, castello, villaggio e neve | fatto (0.18) |
 | Campi di gioco scolpiti in ogni arena | fatti (0.13) |
 | Pila spiegata: ordine, effetti, bersagli con le frecce | fatta (0.12) |
 | Segnalini a numero, dorso ufficiale, colori del turno | fatti (0.11.1) |

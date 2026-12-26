@@ -503,6 +503,7 @@ const SUONI = {
   vittoria() { accordo([392, 523, 659, 784, 1047, 1319], 0.15, 1.6, 0.11, { tipo: 'triangle' }); accordo([262, 330, 392, 523], 0, 3.2, 0.085, { t: 0.95, att: 0.08, tipo: 'triangle' }); soffio(1000, 7000, 1.3, 0.08, { t: 0.7, att: 0.6 }); },
   sconfitta() { accordo([392, 370, 311, 233], 0.36, 1.9, 0.11, { tipo: 'triangle' }); tono(116, 36, 3, 0.36, { t: 1.05, att: 0.05 }); soffio(500, 90, 2.4, 0.18, { t: 1, tipo: 'lowpass' }); },
   scrigno() { for (let i = 0; i < 4; i++) tono(2100 - i * 240, 900, 0.04, 0.05, { t: i * 0.05, tipo: 'square' }); tono(120, 60, 0.16, 0.3, { t: 0.2 }); for (let i = 0; i < 13; i++) { const f = 150 + Math.random() * 130 + i * 9; tono(f, f * (0.8 + Math.random() * 0.5), 0.09, 0.045, { t: 0.3 + i * 0.075 + Math.random() * 0.03, tipo: 'sawtooth' }); } soffio(300, 900, 1.2, 0.12, { t: 0.35, att: 0.5 }); tono(70, 40, 0.4, 0.4, { t: 1.45 }); },
+  vento() { soffio(230, 470, 5.5, 0.2, { att: 2.4, q: 1.5 }); soffio(820, 610, 5, 0.03, { att: 2.6, q: 6 }); },
   orma() { soffio(150, 70, 0.17, 0.2, { att: 0.01, q: 0.8 }); },
   passo() { soffio(240, 820, 0.95, 0.12, { att: 0.45, q: 0.6 }); },
   portale() { soffio(160, 4200, 3.6, 0.32, { att: 2.9 }); tono(55, 220, 3.8, 0.22, { att: 2.6 }); accordo([220, 330, 440, 660], 0.55, 2.4, 0.05, { att: 0.5, tipo: 'triangle' }); } };
