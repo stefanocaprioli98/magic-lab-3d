@@ -776,7 +776,7 @@ $('scNuovo').onclick = () => verso('sala'); $('conto').onclick = $('stato').oncl
 /* dove sta la telecamera in ogni punto */
 const dLib = (g, x, y, z, v) => g.localToWorld(v.set(x, y, z));
 function punto(p, m) { const tv = Math.tan(cam.fov * PI / 360), th = tv * cam.aspect, basso = Math.min(0.3, 150 / H);
-  if (vista == 1) { const d = max(0.52 / th, 0.35 / (tv * (1 - basso))), u = (basso * 0.82 - 0.02) * d * tv, s = Math.sin(INCL - 0.06), c = Math.cos(INCL - 0.06), y = TOP + 0.3 - u * s, z = 2.435 + u * c; p.set(0, y + d * c, z + d * s); m.set(0, y, z); }
+  if (vista == 1) { const d = max(0.62 / th, 0.49 / (tv * (1 - basso))), u = (basso * 0.82 - 0.02) * d * tv, s = Math.sin(INCL - 0.06), c = Math.cos(INCL - 0.06), y = TOP + 0.3 - u * s, z = 2.435 + u * c; p.set(0, y + d * c, z + d * s); m.set(0, y, z); }
   else if (vista == 7) { const d = Math.min(10.2, max(1.3 / th, 3.05 / (tv * (1 - basso * 0.5)))); p.copy(inSala(giroA, RAGGIO - d, 1.85)); m.copy(inSala(giroA, RAGGIO, 1.98 - basso * d * tv * 0.55)); }
   else if (vista == 10) { const d = Math.min(vert ? 10.6 : 9.6, max(3.1 / th, 3.7 / (tv * (1 - basso * 0.4)))); dLib(SCR, vert ? -0.2 : -2.5, 1.0 + d * (vert ? 0.62 : 0.52), 0.6 + d * 0.88, p); dLib(SCR, vert ? 0 : -0.35, 0.85 - basso * 1.2, 0.2, m); }
   else if (vista == 2 || (vista == 3 && !SCELTO)) { const d = Math.min(7.4, max(1.5 / th, 1.42 / (tv * (1 - basso * 0.6)))) * (spinta ? 0.4 : 1), y = 1.22 - basso * d * tv * 0.55; dLib(RAST, 0, y - d * 0.16, 0.2 + d, p); dLib(RAST, 0, y, 0.2, m); }

@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.17.1 · 2026-12-26
+- Scelta dei mazzi: inquadratura più lontana, si vede anche il tavolo attorno
+
 ## 0.17.0 · 2026-12-26
 - La stanza è ora la cima di una torre: la volta è crollata e dal buco un raggio di luna scende sul tavolo e sui due mazzi. La prima volta che si apre si parte guardando la luna
 - Due finestre gotiche danno sulla notte: monti innevati sopra un mare di nebbia
