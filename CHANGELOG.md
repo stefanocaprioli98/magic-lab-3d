@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.19.2 · 2026-12-26
+- Stanza più fluida: niente più blocco la prima volta che si aprono Mazzi, Replay e Impostazioni. Tutto si prepara durante il caricamento
+- Le copertine dei mazzi si caricano in anticipo e una alla volta, mai mentre la telecamera si muove
+- La risoluzione si adatta solo a telecamera ferma, e le luci spente non si calcolano più
+- Con «Movimento ridotto» le impostazioni non restano più a schermo dopo aver chiuso il libro
+
 ## 0.19.1 · 2026-12-26
 - Finestre: la telecamera si mette di fronte e avanza dritta verso il vetro, non arriva più di lato. Al ritorno arretra allo stesso modo
 - Luna rifatta: crateri a rilievo, mari scuri al loro posto, raggiere e un alone più naturale tra le nubi
