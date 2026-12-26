@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.19.6 · 2026-12-26
+- Impostazioni video: si scelgono i fotogrammi al secondo massimi (30, 60, 120 o senza limite), validi nel menu e nei duelli
+
 ## 0.19.5 · 2026-12-26
 - Il contatore dei fotogrammi al secondo sta in alto a destra
 
