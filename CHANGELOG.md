@@ -2,6 +2,25 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.33.0 · 2026-12-28
+Altre 36 carte «Incomplete» fra le più giocate in Modern, provate una per una sul motore delle regole.
+
+**Corrette**
+- Bloodthirsty, Intrepid, Primal, Tainted e Spectral Adversary: paghi il costo quante volte vuoi, e l'effetto vale per quel numero
+- Kaito Shizuki (esce di fase nel turno in cui entra), Garruk Relentless (si trasforma e subisce i danni), Nicol Bolas, Dragon-God (abilità degli altri planeswalker, esilio dalla mano o dal campo)
+- Threads of Disloyalty, Spoils of the Vault, Toolcraft Exemplar, Heart of Kiran (anche togliendo un segnalino fedeltà), Obosh, Experimental Frenzy (niente dalla mano, solo dalla cima del mazzo)
+- Overlord of the Hauntwoods (la terra Everywhere ha tutti e cinque i tipi), Cabal Therapist, Agonizing Remorse, Dragonlord Kolaghan, Meathook Massacre II
+- Dauntless Bodyguard, Angel of Serenity (anche creature nei cimiteri), Zealous Persecution, Coiling Stalker, Pay No Heed
+- Smuggler's Surprise e Silvan Rally: ora si prendono davvero fino a due carte fra quelle macinate, prima una sola
+- Emrakul, the Aeons Torn: la protezione annunciata nella 0.31.0 non fermava le magie che la bersagliavano. Ora non può essere bersaglio di istantanei, stregonerie e aure colorati
+
+**Già giuste (tolta l'etichetta dopo la prova)**
+- Legion's End, Liliana's Triumph, Not Dead After All, Lutri, Darksteel Colossus, Enduring Innocence, Enduring Courage, Kaalia of the Vast, Boseiju, Who Shelters All
+
+**Migliorate, ma restano «Incomplete»**
+- Emrakul, the World Anew: controllo delle creature, follia e protezione da istantanei, stregonerie e aure funzionano; manca la protezione dai permanenti lanciati nel turno
+- Leyline of Combustion: funziona, ma una magia che bersaglia due cose tue la fa scattare due volte
+
 ## 0.32.0 · 2026-12-27
 Le 255 carte dei 12 mazzi pronti, side compresa, controllate sul motore delle regole.
 
