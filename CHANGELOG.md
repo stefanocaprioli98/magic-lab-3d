@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.20.0 · 2026-12-27
+- Lingua delle carte: italiano o inglese, dalle impostazioni del menu o dal menu ☰ anche a duello iniziato
+- In italiano cambiano immagini, nomi, abilità, cronologia e pila, con i testi delle carte stampate in italiano. Dove la scansione italiana manca resta l'immagine inglese, con il testo italiano accanto
+- Nell'editor dei mazzi si cerca anche per nome italiano; «Cambia versione» mostra prima le stampe italiane
+
 ## 0.19.8 · 2026-12-27
 - Duello sul telefono: dei giocatori restano solo i punti vita, in alto e in basso; toccandoli si vedono carte in mano, mazzo, cimitero ed esilio
 - Fasi del turno più piccole, sulla stessa riga dei punti vita
