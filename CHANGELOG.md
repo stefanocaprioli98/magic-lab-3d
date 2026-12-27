@@ -2,6 +2,14 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.35.0 · 2026-12-28
+**Santuario**
+- Giorno e notte: nel libro delle impostazioni c'è l'interruttore «Segue l'ora». Acceso, la torre segue l'orologio del dispositivo, con alba e tramonto calcolati giorno per giorno. Di norma è spento e resta sempre notte
+- Di giorno il sole sorge a sinistra e tramonta a destra: raggi dalle finestre, chiazze di luce e ombre si spostano con lui. Bracieri, camino, candele e luce lunare si spengono; restano le torce della galleria, che è sempre buia
+- Fuori dalle finestre cielo e monti cambiano: alba, mattino, mezzogiorno, pomeriggio, tramonto
+- La neve non cade più sempre: va e viene a momenti, di giorno e di notte
+- Drago rifatto da capo: testa, muscoli, zampe, corna, squame in rilievo e ali più ampie. Vola molto più lontano, davanti ai monti
+
 ## 0.34.0 · 2026-12-28
 **Santuario**
 - I sassi accanto allo scrigno hanno una texture di roccia vera, nitida anche da vicino e intonata al muro
