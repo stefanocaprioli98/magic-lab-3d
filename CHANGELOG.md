@@ -2,6 +2,16 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.26.0 · 2026-12-27
+**Costruzione dei mazzi**
+- Tasto verde «Salva», anche mentre guardi una carta. Ogni modifica si salva comunque da sola: il tasto lo conferma con «Salvato ✓» e, toccandolo, il mazzo va subito nell’account
+- Anche il nome del mazzo si salva mentre lo scrivi; i mazzi incompleti restano in memoria e si finiscono quando vuoi
+- «Elimina» nella schermata del mazzo nello scrigno, con conferma (solo per i propri mazzi)
+**Scrigno**
+- Si cambia pagina scorrendo di lato con il dito, trascinando con il mouse o con le frecce
+**Carte in italiano**
+- Testi nitidi per 9.835 carte: dove la scansione italiana è sfocata, nome, tipo e testo vengono riscritti sulla stampa inglese nitida. Su queste carte non c’è il testo di colore
+
 ## 0.25.0 · 2026-12-27
 **Menu**
 - La musica del menu non si ferma più entrando nella costruzione dei mazzi o nell’account

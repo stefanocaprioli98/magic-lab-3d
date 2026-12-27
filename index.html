@@ -54,9 +54,10 @@ h1 small{display:block;margin-top:3px;font:14px/1.2 Georgia,serif;letter-spacing
 .durata{display:flex}.durata button:first-child{border-radius:4px 0 0 4px;border-right:0}.durata button:last-child{border-radius:0 4px 4px 0}
 @media(max-height:480px){#sfida{flex-direction:row;flex-wrap:wrap;justify-content:center}#sfida .vs{flex:1 0 100%}}
 #sopra{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:9;background:#1a0d10;opacity:0;transition:opacity .4s;pointer-events:none}#sopra.si{opacity:1;pointer-events:auto}
+#maVia{border-color:#b5483c;color:#ffc9bd}#maVia.sicuro{background:#8e2219;border-color:#ff9a86;color:#fff}
 </style></head><body>
 <canvas id="c" role="img" aria-label="Sala gotica con cinque portali, uno per colore di mana, e un tavolo di pietra con due mazzi"></canvas>
-<h1>Magic Lab 3D<small>versione 0.25.0</small></h1><div id="piano" aria-live="polite"></div><div id="msg" aria-live="polite"></div>
+<h1>Magic Lab 3D<small>versione 0.26.0</small></h1><div id="piano" aria-live="polite"></div><div id="msg" aria-live="polite"></div>
 <button id="stato" aria-live="polite"><b></b><span><i aria-hidden="true"></i><em></em></span></button>
 <nav><button class="p" id="gioca">Duella</button><button id="deck">Mazzi</button><button id="repl">Replay</button><button id="opz">Impostazioni</button></nav>
 <section id="sfida" aria-label="La sfida"><div class="vs"><button id="sf-io"><small>Tu</small><b></b><em></em></button><span>contro</span><button id="sf-lui"><small>Avversario (CPU)</small><b></b><em></em></button></div><div class="fila"><button data-torna>← Indietro</button><button id="sfInv" aria-label="Scambia i due mazzi">⇄ Scambia</button><button id="sfLiv"></button></div><div class="fila"><div class="durata" role="group" aria-label="Durata del match"><button data-match="1">Match unico</button><button data-match="3">Al meglio di tre</button></div><button class="p" id="sfDuella">Scegli l’arena →</button></div></section>
@@ -65,8 +66,8 @@ h1 small{display:block;margin-top:3px;font:14px/1.2 Georgia,serif;letter-spacing
 <section class="barra" id="scrigno" aria-label="Lo scrigno dei mazzi"><p>I tuoi mazzi sono qui dentro: tocca lo scrigno</p><div class="fila"><button data-torna>← Indietro</button><button class="p" id="scApri">Apri lo scrigno</button></div></section>
 <section class="barra" id="archivio" aria-label="Archivio dei replay"><p id="arcTesto" aria-live="polite"></p><div class="fila"><button data-torna>← Indietro</button><button id="arcPag" style="display:none"></button></div></section>
 <section class="barra" id="memoria" aria-label="Replay scelto"><h2 id="meNome"></h2><p id="meInfo"></p><div class="fila"><button data-torna>← Indietro</button><button id="meVia">Elimina</button><button class="p" id="meGuarda">Guarda</button></div></section>
-<section class="barra" id="scaffale" aria-label="Mazzi nello scrigno"><p>Tocca un mazzo per aprirlo</p><div class="fila"><button data-torna>← Indietro</button><button id="scPag" style="display:none"></button><button class="p" id="scNuovo">Crea o importa</button></div></section>
-<section class="barra" id="scatola" aria-label="Mazzo scelto"><h2 id="maNome"></h2><p id="maInfo"></p><div class="fila"><button data-torna>← Indietro</button><button id="maCarte">Carte</button><button id="maMod">Modifica</button><button class="p" id="maUsa">Gioca con questo</button></div></section>
+<section class="barra" id="scaffale" aria-label="Mazzi nello scrigno"><p id="scDi">Tocca un mazzo per aprirlo</p><div class="fila"><button data-torna>← Indietro</button><button id="scPag" style="display:none"></button><button class="p" id="scNuovo">Crea o importa</button></div></section>
+<section class="barra" id="scatola" aria-label="Mazzo scelto"><h2 id="maNome"></h2><p id="maInfo"></p><div class="fila"><button data-torna>← Indietro</button><button id="maCarte">Carte</button><button id="maMod">Modifica</button><button id="maVia" class="via">Elimina</button><button class="p" id="maUsa">Gioca con questo</button></div></section>
 <section class="barra" id="finestra" aria-label="Alla finestra"><div class="fila"><button data-torna>← Indietro</button></div></section>
 <section class="barra" id="fuoco" aria-label="Camino"><p>Tocca il tomo tra le fiamme</p><div class="fila"><button data-torna>← Indietro</button><button class="p" id="fuApri">Apri le impostazioni</button></div></section>
 <div id="elenco" class="foglio" role="dialog" aria-label="Mazzo"></div>
