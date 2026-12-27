@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.19.7 · 2026-12-27
+- Il gioco si installa come app su PC, iPhone e Android: icona con la fiala eterea, nome e apertura a schermo intero, senza barre del browser
+
 ## 0.19.6 · 2026-12-26
 - Impostazioni video: si scelgono i fotogrammi al secondo massimi (30, 60, 120 o senza limite), validi nel menu e nei duelli
 

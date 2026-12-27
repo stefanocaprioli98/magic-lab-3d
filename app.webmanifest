@@ -1,0 +1,36 @@
+{
+ "id": "/magic-lab-3d/",
+ "name": "Magic Lab 3D",
+ "short_name": "Magic Lab 3D",
+ "description": "Simulatore 3D di Magic in formato Modern",
+ "lang": "it",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#050409",
+ "theme_color": "#050409",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "assets/app/icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/app/icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/app/icona-piena.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
