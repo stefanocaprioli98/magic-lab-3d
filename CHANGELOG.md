@@ -2,6 +2,19 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.24.0 · 2026-12-27
+**Match unico o al meglio di tre**
+- Prima del duello scegli: match unico (senza side) o al meglio di tre
+- Al meglio di tre vince chi arriva a due partite; fra una e l’altra si scambiano carte con la side e chi ha perso sceglie chi comincia (dopo un pareggio sceglie chi aveva scelto prima)
+- Anche l’avversario cambia carte con la sua side, in base al tuo mazzo
+- Punteggio accanto ai punti vita, «Concedi questa partita» e match che riprende se chiudi il gioco
+**La side nei mazzi**
+- Ogni mazzo ha la sua sezione Side, anche vuota, nella costruzione e nel menu, con «Aggiungi alla side»
+- Boros Burn e Golgari Midrange hanno ora la loro side da 15 carte, come gli altri dieci mazzi pronti
+**Carte**
+- Leonin Arbiter ora funziona: vieta di cercare nel grimorio e chi paga {2} ignora il divieto fino a fine turno
+- Se una carta ha un effetto che non funziona ancora, l’avviso dice quale
+
 ## 0.23.0 · 2026-12-27
 **Importare ed esportare i mazzi**
 - Nuova schermata: «Incolla la lista» con un tocco, oppure un file; su PC basta Ctrl+V nella pagina dei mazzi

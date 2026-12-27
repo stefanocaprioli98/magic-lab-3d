@@ -69,7 +69,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 ## Limiti noti
 - Circa una carta Modern su dieci ha effetti che il motore non copre del tutto: nella sala dei mazzi è segnata «Incompleta».
 - Il computer gioca peggio con i mazzi combo.
-- La riserva si costruisce e si salva, ma le partite sono singole.
+- Nel match unico la side non esiste: le carte che pescano «da fuori dalla partita» la trovano solo al meglio di tre.
 - Le carte sono in inglese. Serve internet per le loro immagini.
 
 ## Provarlo in locale
