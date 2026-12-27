@@ -2,6 +2,19 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.25.0 · 2026-12-27
+**Menu**
+- La musica del menu non si ferma più entrando nella costruzione dei mazzi o nell’account
+- Mazzi e account si aprono sopra la stanza in circa un secondo; premendo «Modifica» non compare più la schermata del duello
+- «Usa questo» riporta alla scelta della sfida
+**Costruzione dei mazzi**
+- Tre modi di vedere un mazzo: «Per tipo», «Elenco» e «Griglia» (tutte le miniature vicine, senza categorie). La scelta resta memorizzata
+**Carte in italiano**
+- Tolte 325 finte immagini italiane, che erano in realtà inglesi con la scritta «Localized Image Not Available»
+- Per 1.461 carte senza una scansione italiana (Mirrodin, Kamigawa, Ravnica…) la carta viene ricomposta: stampa inglese nitida con nome, tipo e testo italiani ufficiali
+- Le immagini sfocate vengono corrette anche nella costruzione dei mazzi e nelle miniature su PC
+- Nomi in italiano anche negli elenchi e negli avvisi della costruzione dei mazzi
+
 ## 0.24.0 · 2026-12-27
 **Match unico o al meglio di tre**
 - Prima del duello scegli: match unico (senza side) o al meglio di tre
