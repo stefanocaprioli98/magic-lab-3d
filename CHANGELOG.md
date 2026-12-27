@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.33.1 · 2026-12-28
+Planeswalker: regole di base provate sul motore, e attacco più chiaro.
+
+- Per attaccare un planeswalker nemico basta toccarlo e poi scegliere le creature; in alto leggi quante vanno su chi
+- «Danno possibile» non conta più come danni all'avversario quelli diretti a un planeswalker
+- La cronologia dice quale planeswalker viene attaccato e quanta fedeltà perde
+
 ## 0.33.0 · 2026-12-28
 Altre 36 carte «Incomplete» fra le più giocate in Modern, provate una per una sul motore delle regole.
 
