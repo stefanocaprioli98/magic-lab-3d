@@ -2,6 +2,18 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.28.0 · 2026-12-27
+**Duello**
+- Le pedine mostrano la loro immagine: prima un Tesoro poteva apparire come un Dinosauro 3/3, perché alcune pedine sono stampate a due facce. Era sbagliata solo la figura: la pedina funzionava da Tesoro
+- Terre come Catacombe Verdeggianti: il tasto ora si chiama «Attiva», con l’effetto scritto sotto
+- Quando cerchi una carta nel mazzo, le copie uguali sono raccolte in una sola con il numero, «Conferma» resta sempre visibile e si accende solo dopo aver scelto; per non prendere nulla c’è «Non prendere niente»
+
+**Replay**
+- Avanti e indietro di un passo alla volta, con scritto che cosa è successo; restano la pausa, la barra e il salto di turno (da tastiera: frecce per il passo, Maiusc + frecce per il turno)
+- «Mostra / Nascondi mano avversario», anche nei replay già salvati
+- «Log»: tutto il duello scritto passo per passo, da copiare o salvare come file .txt
+- «Video»: esporta il replay in mp4, 1080p o 720p, orizzontale o verticale, a velocità normale o 2x. Si registra mentre il duello scorre, quindi la pagina deve restare aperta
+
 ## 0.27.0 · 2026-12-27
 **Regole**
 - Motore di regole aggiornato all’ultima versione pubblicata (27 dicembre 2026). Le carte segnalate come incomplete scendono da 2.281 a 2.028 su 23.063
