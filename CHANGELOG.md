@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.20.3 · 2026-12-27
+- Fiala del caricamento: la percentuale non dovrebbe più sparire mentre il telefono è occupato a caricare
+
 ## 0.20.2 · 2026-12-27
 - Carte in italiano: corretto il riquadro del testo, che restava mezzo vuoto quando c'erano simboli di mana, e che a volte non compariva
 
