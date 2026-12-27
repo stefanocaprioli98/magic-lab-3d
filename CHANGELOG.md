@@ -2,6 +2,16 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.34.0 · 2026-12-28
+**Santuario**
+- I sassi accanto allo scrigno hanno una texture di roccia vera, nitida anche da vicino e intonata al muro
+- Dalla finestra, ogni tanto, si vede passare un drago in lontananza: squame, cresta, ali con vene e strappi, qualche colpo d'ala e poi plana. Cambia rotta ogni volta
+- Libro delle impostazioni: titoli in rilievo, voci e tasti incisi nella pagina, cursori scavati con un sigillo di ceralacca
+
+**Replay**
+- Tasto Log accanto a Elimina: apre subito il registro scritto, senza far partire il replay. Da lì si copia o si salva
+- Il registro dice quale planeswalker viene attaccato, riassume il mulligan in una riga e scrive «carta coperta» in italiano
+
 ## 0.33.1 · 2026-12-28
 Planeswalker: regole di base provate sul motore, e attacco più chiaro.
 
