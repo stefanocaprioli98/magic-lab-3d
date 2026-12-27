@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.20.2 · 2026-12-27
+- Carte in italiano: corretto il riquadro del testo, che restava mezzo vuoto quando c'erano simboli di mana, e che a volte non compariva
+
 ## 0.20.1 · 2026-12-27
 - Icona nuova: la fiala eterea con attorno le gemme dei cinque colori del mana
 
