@@ -2,6 +2,20 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.29.0 · 2026-12-27
+**Duello**
+- Quando una carta ti chiede qualcosa (per esempio la Fiala Eterea), messaggio, carta e tasti «Sì» / «No» sono al centro dello schermo, con misure adatte a PC, telefono in verticale e in orizzontale. «Guarda il tavolo» li sposta di lato
+- Le carte dell’avversario sono girate verso di lui; passandoci sopra, o toccandole dal telefono, si vedono dritte
+- Tenendo premuto su una carta che puoi usare compaiono anche i suoi tasti: prima si apriva solo da leggere, e carte come la Mappa della Spedizione sembravano bloccate nel turno avversario. Se tocchi in mano una carta che adesso non puoi giocare, c’è scritto perché
+- «Gioca dal cimitero» e «Gioca dall’esilio»: le carte giocabili coperte da altre, che prima non si potevano toccare, hanno il loro tasto
+- Uscendo da un duello scegli se salvare il replay o no; i duelli finiti si salvano sempre da soli. Ogni replay ha il suo log
+
+**Carte**
+- Nethergoyf: funziona la fuga dal cimitero, con almeno quattro tipi fra le carte esiliate, anche per l’avversario
+- Wish: prendi una carta dalla side e la giochi in quel turno (la side si usa solo al meglio di tre)
+- Damping Sphere vale anche per altre 20 terre, fra cui Nykthos, Cabal Coffers, Cloudpost e Lotus Field
+- In italiano anche le versioni scelte a mano, quando la cornice è di quelle normali; le altre restano in inglese
+
 ## 0.28.0 · 2026-12-27
 **Duello**
 - Le pedine mostrano la loro immagine: prima un Tesoro poteva apparire come un Dinosauro 3/3, perché alcune pedine sono stampate a due facce. Era sbagliata solo la figura: la pedina funzionava da Tesoro
