@@ -2,6 +2,27 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.31.0 · 2026-12-27
+Le carte segnate «Incompleta» più giocabili in Modern, provate una per una: 47 carte.
+
+**Corrette (il motore sbagliava qualcosa)**
+- Liliana of the Veil: ora funziona anche il −6. Tu formi i due mucchi, l’avversario sceglie quale sacrificare
+- Emrakul, the Aeons Torn: la protezione dalle magie colorate ora c’è davvero
+- Searing Blaze (bersagli e danni con Landfall), Neoform (segnalino +1/+1), Disrupting Shoal (valore X), Harnessed Lightning, Timely Reinforcements, Hurkyl's Recall, Surge of Salvation, Burrenton Forge-Tender
+- Vendilion Clique, Deep-Cavern Bat, Matter Reshaper, Drowner of Truth, Serra Paragon, Galvanic Relay (anche con storm), Hive Mind
+- Blood Sun (le terre tengono le abilità di mana), Alpine Moon, Sanctum Prelate, Lavinia, Phyrexian Unlife, Winding Constrictor, Shadow of Doubt, Chancellor of the Annex (anche dalla mano iniziale)
+- Banefire: con X da 5 in su non si può neutralizzare. Resta «Incompleta» perché i suoi danni si possono ancora prevenire
+
+**Già giuste (tolta l’etichetta dopo la prova)**
+- Meddling Mage, Phyrexian Revoker, Reality Smasher, Goblin Ringleader, Indomitable Creativity, Finale of Devastation, Mindbreak Trap, Extirpate, Tectonic Edge, Petrified Hamlet, Atraxa, Hostage Taker, Vines of Vastwood, Dromoka's Command, Dryad Militant, Experimental Augury, Kami of False Hope, Glimpse of Tomorrow, Bonfire of the Damned, Search for Azcanta, Spyglass Siren, Mage's Attendant
+
+**Giorno e notte**
+- La correzione annunciata nella 0.29.1 non era arrivata nei dati delle carte: ora c’è, per tutte e 35 le carte che si trasformano di notte
+
+**Scelte più chiare**
+- Quando una carta ti fa nominare una carta, scegli dall’immagine, e vedi solo quelle che la carta permette (per esempio niente terre per Meddling Mage)
+- Stessa cosa per la fonte dei danni da prevenire e per i mucchi di Liliana
+
 ## 0.30.0 · 2026-12-27
 - Toccando una carta che si può usare, i tasti («Attiva», «Lancia», «Gioca la terra») compaiono accanto a lei senza ingrandirla. Per leggerla: «Leggi la carta», oppure tieni premuto
 - Il valore di X lo scegli tu al centro dello schermo, con − e +, il massimo possibile e il costo totale; lo stesso per le quantità da pagare
