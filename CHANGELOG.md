@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.20.1 · 2026-12-27
+- Icona nuova: la fiala eterea con attorno le gemme dei cinque colori del mana
+
 ## 0.20.0 · 2026-12-27
 - Lingua delle carte: italiano o inglese, dalle impostazioni del menu o dal menu ☰ anche a duello iniziato
 - In italiano cambiano immagini, nomi, abilità, cronologia e pila, con i testi delle carte stampate in italiano. Dove la scansione italiana manca resta l'immagine inglese, con il testo italiano accanto
