@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.27.0 · 2026-12-27
+**Regole**
+- Motore di regole aggiornato all’ultima versione pubblicata (27 dicembre 2026). Le carte segnalate come incomplete scendono da 2.281 a 2.028 su 23.063
+- Corrette a mano: Sanctifier en-Vec (esilia solo le carte nere e rosse), Damping Sphere (Tron, Eldrazi Temple, terre filtro e terre che ne riprendono un’altra danno un solo mana incolore), Obsidian Charmaw (sconto), Ral, Leyline Prodigy (+1), Tarmogoyf e simili quando perdono le abilità (0/1 e non 0/0)
+- Verificate e non più segnalate: Galvanic Discharge, Violent Urge, The Wandering Minstrel
+- Limiti noti nei mazzi pronti: Nethergoyf non può essere lanciato dal cimitero (fuga); la copia di Ob Nixilis, the Adversary entra con 3 di fedeltà invece che con la forza sacrificata; con Wish la carta presa dalla riserva resta in mano; con Damping Sphere, terre come Nykthos e Cabal Coffers danno ancora più mana
+
 ## 0.26.0 · 2026-12-27
 **Costruzione dei mazzi**
 - Tasto verde «Salva», anche mentre guardi una carta. Ogni modifica si salva comunque da sola: il tasto lo conferma con «Salvato ✓» e, toccandolo, il mazzo va subito nell’account
