@@ -2,6 +2,15 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.30.0 · 2026-12-27
+- Toccando una carta che si può usare, i tasti («Attiva», «Lancia», «Gioca la terra») compaiono accanto a lei senza ingrandirla. Per leggerla: «Leggi la carta», oppure tieni premuto
+- Il valore di X lo scegli tu al centro dello schermo, con − e +, il massimo possibile e il costo totale; lo stesso per le quantità da pagare
+- Il tasto delle pedine dice cosa fa l’abilità (Tesoro, Cibo, Indizio, Sangue, Mappa, Lander, Mutagen, Pietra del Potere e altre)
+- Se una carta in campo non si può usare c’è il motivo: già TAPpata, appena entrata, solo nella tua Main
+- Le pedine che danno mana sacrificandosi si illuminano quando si possono usare
+- Abilità dalla mano con il nome giusto: Cycling, Channel, Bloodrush, Transmute, Reinforce e Plot erano tutte scritte «Sospendi»
+- Immagine giusta per l’Incubatrice trasformata
+
 ## 0.29.2 · 2026-12-27
 - Nel turno avversario il gioco si ferma in ogni fase in cui hai una carta o un’abilità da usare, comprese Upkeep, Draw e Main; prima lì passava da solo. «Passa tutto il turno» salta le altre soste di quel turno: ti fermi comunque per bloccare o per rispondere a una magia
 - Toccando una tua carta in campo la cui abilità adesso non si può usare, c’è scritto perché

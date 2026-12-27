@@ -46,7 +46,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 - Per avvicinarti al tavolo usa la rotella, due dita, il doppio tocco o i tasti + e −. Con il mouse, passa su una carta per leggerla in grande.
 - «Danno possibile», sul tavolo, dice quanto danno faresti attaccando in questo turno se l'avversario non bloccasse.
 - La barra in alto mostra la fase del turno, con il nome inglese: toccala per la spiegazione.
-- Tocca una carta per vederla in grande e scegliere cosa farne, oppure trascinala sul tavolo. Quelle giocabili si illuminano.
+- Le carte che puoi usare si illuminano: toccane una e accanto compaiono i tasti («Lancia», «Attiva»…), oppure trascinala dalla mano al tavolo. Per leggerla in grande tieni premuto, o tocca «Leggi la carta». Se il costo ha una X, il valore lo scegli tu.
 - Per i bersagli tocca la creatura o il riquadro del giocatore.
 - Il gioco salta i momenti in cui di solito non c'è nulla da fare; «Fermati a ogni passo», nel menu in alto a destra, li mostra tutti.
 - «Decidi tu» lascia una scelta al computer.
