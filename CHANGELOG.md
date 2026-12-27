@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.19.8 · 2026-12-27
+- Duello sul telefono: dei giocatori restano solo i punti vita, in alto e in basso; toccandoli si vedono carte in mano, mazzo, cimitero ed esilio
+- Fasi del turno più piccole, sulla stessa riga dei punti vita
+- Si guarda il tavolo più dall'alto: le terre non finiscono più sotto le carte in mano
+- Il tasto ☰ apre un menu con velocità, cronologia, musica, volumi, ambiente e uscita; si chiude toccando fuori, anche su PC
+
 ## 0.19.7 · 2026-12-27
 - Il gioco si installa come app su PC, iPhone e Android: icona con la fiala eterea, nome e apertura a schermo intero, senza barre del browser
 
