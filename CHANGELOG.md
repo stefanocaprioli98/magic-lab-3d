@@ -2,6 +2,15 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.23.0 · 2026-12-27
+**Importare ed esportare i mazzi**
+- Nuova schermata: «Incolla la lista» con un tocco, oppure un file; su PC basta Ctrl+V nella pagina dei mazzi
+- Controllo immediato: numero di carte, carte bandite nel Modern per nome, non trovate, troppe copie
+- Guida per Moxfield, MTGDecks, MTGGoldfish e Archidekt
+- Si leggono anche liste con i nomi in italiano, tabelle copiate da una pagina e il compagno di Arena
+- Esportazione: copia la lista, condividi (sul telefono) o scarica il file .txt
+- La banlist si aggiorna da sola ogni tre giorni
+
 ## 0.22.0 · 2026-12-27
 - Carte in italiano nitide: dove la scansione italiana è sfocata, l'illustrazione viene presa dalla stessa stampa in inglese e il testo italiano è più netto
 - Carte più nette in mano e sul tavolo durante il duello, in italiano e in inglese

@@ -128,6 +128,9 @@ body[data-turno=mio]::after{animation:turnoMio 1.5s ease-out}body[data-turno=suo
 @media(orientation:landscape) and (max-height:500px){#scheda .modi.ita{max-height:62vh;padding-block:8px;font-size:14px;line-height:1.3}}
 /* gioco aperto dalla schermata Home su iPhone: senza questo l'altezza a volte resta corta e in fondo rimane una striscia vuota */
 @media(display-mode:standalone){html{height:auto;min-height:calc(100% + env(safe-area-inset-top))}}
+/* ---- importa un mazzo ---- */
+#conto .imp{display:flex;flex-direction:column;align-items:center;gap:10px;width:min(620px,100%)}#conto .imp textarea{width:100%;box-sizing:border-box;height:min(26vh,230px);font-size:16px}#conto .imp>input:not([hidden]){width:100%;box-sizing:border-box;font-size:16px}.imp .esito{width:100%;display:flex;flex-direction:column;gap:3px}.imp .esito:empty{display:none}.imp .esito p{max-width:none;text-align:left;font-size:15px}.imp .esito .tot{font-weight:700;font-size:17px;color:#ffe0a0}.imp .esito .ok{color:#9be8a4}.imp .esito .avv{color:#ffd48a}.guida{width:100%;display:flex;flex-direction:column;align-items:center;gap:7px;padding-top:9px;border-top:1px solid #7d5f3460}.guida p{font-size:15px}.guida a{color:#ffd48a}.guida .pie{flex-wrap:wrap;gap:6px}
+@media(max-height:500px){#conto .imp textarea{height:92px}#conto .imp{gap:7px}}
 #carico{position:fixed;inset:0;display:grid;place-items:center;background:#150c0e;transition:opacity 1.2s;pointer-events:none;letter-spacing:.1em}</style></head><body>
 <canvas id="c" role="img" aria-label="Arena di Ravnica: tavolo di marmo su una terrazza sopra una città infinita al tramonto, sotto la pioggia"></canvas><div id="vig"></div>
 <button class="pv" id="opp"><b>20</b><span>Avversario (CPU)<small></small></span></button><button class="pv" id="io"><b>20</b><span>Tu<small></small></span></button>
