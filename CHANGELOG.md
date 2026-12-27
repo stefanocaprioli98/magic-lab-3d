@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.21.0 · 2026-12-27
+- Se il telefono ricarica o chiude il gioco, il duello riprende da dove eri; se riparti dalla home trovi «Riprendi il duello»
+- Il duello usa circa 58 MB di memoria in meno
+- iPhone, gioco aperto dalla schermata Home: corretta l'altezza, che a volte lasciava una striscia vuota in fondo
+
 ## 0.20.3 · 2026-12-27
 - Fiala del caricamento: la percentuale non dovrebbe più sparire mentre il telefono è occupato a caricare
 

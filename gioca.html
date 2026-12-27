@@ -126,6 +126,8 @@ body[data-turno=mio]::after{animation:turnoMio 1.5s ease-out}body[data-turno=suo
 @media(orientation:landscape) and (max-height:500px){#dom{top:calc(var(--su) + 42px)}}
 
 @media(orientation:landscape) and (max-height:500px){#scheda .modi.ita{max-height:62vh;padding-block:8px;font-size:14px;line-height:1.3}}
+/* gioco aperto dalla schermata Home su iPhone: senza questo l'altezza a volte resta corta e in fondo rimane una striscia vuota */
+@media(display-mode:standalone){html{height:auto;min-height:calc(100% + env(safe-area-inset-top))}}
 #carico{position:fixed;inset:0;display:grid;place-items:center;background:#150c0e;transition:opacity 1.2s;pointer-events:none;letter-spacing:.1em}</style></head><body>
 <canvas id="c" role="img" aria-label="Arena di Ravnica: tavolo di marmo su una terrazza sopra una città infinita al tramonto, sotto la pioggia"></canvas><div id="vig"></div>
 <button class="pv" id="opp"><b>20</b><span>Avversario (CPU)<small></small></span></button><button class="pv" id="io"><b>20</b><span>Tu<small></small></span></button>

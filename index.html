@@ -47,9 +47,12 @@ h1 small{display:block;margin-top:3px;font:14px/1.2 Georgia,serif;letter-spacing
 
 /* in verticale le impostazioni stanno tutte su una pagina: cursori su una riga, tasti un po' più bassi */
 @media(orientation:portrait){.pag .volumi{grid-template-columns:auto minmax(0,1fr) 2.7em;gap:.1em .5em;font-size:.98em}.pag .volumi label{grid-column:auto;margin:0}.pag .volumi input{height:27px}#pagD .fila button{min-height:36px}#pagD h2{font-size:1.55em}}
+#ripresa{position:fixed;z-index:3;left:50%;transform:translateX(-50%);top:calc(max(12px,env(safe-area-inset-top)) + 76px);display:flex;gap:6px;white-space:nowrap}.vicino #ripresa{display:none}@media(orientation:landscape){#ripresa{top:104px}}@media(max-height:480px){#ripresa{top:84px}}
+/* gioco aperto dalla schermata Home su iPhone: senza questo l'altezza a volte resta corta e in fondo rimane una striscia vuota */
+@media(display-mode:standalone){html{height:auto;min-height:calc(100% + env(safe-area-inset-top))}}
 </style></head><body>
 <canvas id="c" role="img" aria-label="Sala gotica con cinque portali, uno per colore di mana, e un tavolo di pietra con due mazzi"></canvas>
-<h1>Magic Lab 3D<small>versione 0.20.3</small></h1><div id="piano" aria-live="polite"></div><div id="msg" aria-live="polite"></div>
+<h1>Magic Lab 3D<small>versione 0.21.0</small></h1><div id="piano" aria-live="polite"></div><div id="msg" aria-live="polite"></div>
 <button id="stato" aria-live="polite"><b></b><span><i aria-hidden="true"></i><em></em></span></button>
 <nav><button class="p" id="gioca">Duella</button><button id="deck">Mazzi</button><button id="repl">Replay</button><button id="opz">Impostazioni</button></nav>
 <section id="sfida" aria-label="La sfida"><div class="vs"><button id="sf-io"><small>Tu</small><b></b><em></em></button><span>contro</span><button id="sf-lui"><small>Avversario (CPU)</small><b></b><em></em></button></div><div class="fila"><button data-torna>← Indietro</button><button id="sfInv" aria-label="Scambia i due mazzi">⇄ Scambia</button><button id="sfLiv"></button><button class="p" id="sfDuella">Scegli l’arena →</button></div></section>

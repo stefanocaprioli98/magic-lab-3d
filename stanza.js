@@ -626,6 +626,10 @@ addEventListener('online', () => { if (UID && !UT) firebase().then(({ auth }) =>
 const REPLAY_MAX = 32, archivio_ = () => new Promise((ok, no) => { const r = indexedDB.open('mlab-replay', 1); r.onupgradeneeded = () => { r.result.createObjectStore('indice', { keyPath: 'id' }); r.result.createObjectStore('dati'); }; r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
 async function inArchivio(come, f) { const db = await archivio_(); try { return await new Promise((ok, no) => { const t = db.transaction(['indice', 'dati'], come), q = f(t.objectStore('indice'), t.objectStore('dati')); t.oncomplete = () => ok(q?.result); t.onerror = t.onabort = () => no(t.error); }); } finally { db.close(); } }
 const replayTutti = () => inArchivio('readonly', i => i.getAll()).then(L => L.sort((a, b) => b.data - a.data)), replayVia = id => inArchivio('readwrite', (i, d) => { i.delete(id); return d.delete(id); });
+/* il duello in corso, salvato a ogni tua scelta: se il telefono ricarica o chiude la pagina, si riprende da lì. Scritture in fila, così un salvataggio lento non torna dopo la cancellazione */
+const duelloDB = async (come, f) => { const db = await new Promise((ok, no) => { const r = indexedDB.open('mlab-duello', 1); r.onupgradeneeded = () => r.result.createObjectStore('d'); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); }); try { return await new Promise((ok, no) => { const t = db.transaction('d', come), q = f(t.objectStore('d')); t.oncomplete = () => ok(q?.result); t.onerror = t.onabort = () => no(t.error); }); } finally { db.close(); } };
+let duelloFila = Promise.resolve(); const inFilaD = f => duelloFila = duelloFila.then(f).catch(e => { console.warn('duello in corso', e); });
+const duelloSalva = d => inFilaD(() => duelloDB('readwrite', s => s.put(d, 'ora'))), duelloVia = () => inFilaD(() => duelloDB('readwrite', s => s.delete('ora'))), duelloLeggi = () => duelloDB('readonly', s => s.get('ora')).then(d => d && Date.now() - d.data < 864e5 * 3 ? d : null).catch(() => null);
 /* ---------- suoni: tre volumi separati (gioco, musica del menu, musica dei duelli), uguali nella stanza e in partita ---------- */
 const VOL = { gioco: 0.8, menu: 0.7, duello: 0.7, ...leggi('volumi', {}) };
 const AU = { C: null, q: '', el: null, fine: 0, pausa: 0, duello: false, visto: {} }; window.AUDIO = AU;
@@ -929,6 +933,8 @@ const AVVIATI = new Set(), chiedi = f => { if (navigator.connection?.saveData ||
 function prepara() { if (!location.hash && !fermo && !sessionStorage.getItem('mlab-luna')) { try { sessionStorage.setItem('mlab-luna', '1'); } catch { /* pazienza */ } posa.p.set(0, 2.5, 2.1); posa.m.copy(posa.p).addScaledVector(LUNA_, 6); parte(4); } ['motore.wasm.gz', 'indice.json.gz', PORTALI[sel].a + '.js'].forEach(chiedi); }
 /* è un gioco, non una pagina: tenendo premuto niente testo evidenziato né menu del browser (tranne nei campi di testo) */
 for (const n of ['selectstart', 'contextmenu', 'dragstart']) document.addEventListener(n, e => { if (!e.target.closest?.('input,textarea,select')) e.preventDefault(); });
+/* un duello lasciato a metà (telefono che chiude il gioco): si può riprendere dalla home */
+FIALA.piena.then(duelloLeggi).then(d => { if (!d) return; const b = document.createElement('div'), s = document.createElement('button'), x = document.createElement('button'); b.id = 'ripresa'; s.className = 'p'; s.textContent = `Riprendi il duello · turno ${d.turno}`; x.textContent = '✕'; x.setAttribute('aria-label', 'Lascia perdere il duello'); s.onclick = () => vaiA('gioca.html?arena=' + d.arena); x.onclick = () => { b.remove(); duelloVia(); }; b.append(s, x); document.body.append(b); });
 function inVerticale(a, p, m) { p.set(0, 3.5, 9.75); m.set(0, 2.05, -2); }
 const liscia = k => k * k * (3 - 2 * k);
 function telecamera(dt, t) {
