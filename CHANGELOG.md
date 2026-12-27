@@ -2,6 +2,19 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.32.0 · 2026-12-27
+Le 255 carte dei 12 mazzi pronti, side compresa, controllate sul motore delle regole.
+
+**Corrette**
+- Eldrazi Temple: con due copie in campo il gioco contava meno mana di quello vero, e per esempio non lasciava lanciare Thought-Knot Seer
+- Thraben Charm: il terzo effetto non esiliava i cimiteri. Ora funziona, su uno o su entrambi i giocatori. Stesso errore corretto in The Death of Gwen Stacy
+- Engineered Explosives, Prismatic Ending e tutte le carte che contano i colori del mana speso: il pagamento automatico usa più colori diversi possibile
+- Spelunking e The Wandering Minstrel: le terre che entrerebbero TAPpate entrano sempre STAPpate, senza chiedere
+
+**Limiti rimasti nei mazzi pronti**
+- Hanweir Battlements: la fusione con Hanweir Garrison non riesce (le due carte vanno in esilio e basta). Tutte le carte che si fondono sono ora segnate «Incompleta»
+- Ob Nixilis, the Adversary: la copia entra con 3 di fedeltà invece che con la forza sacrificata
+
 ## 0.31.0 · 2026-12-27
 Le carte segnate «Incompleta» più giocabili in Modern, provate una per una: 47 carte.
 
