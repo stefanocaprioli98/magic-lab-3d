@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.29.2 · 2026-12-27
+- Nel turno avversario il gioco si ferma in ogni fase in cui hai una carta o un’abilità da usare, comprese Upkeep, Draw e Main; prima lì passava da solo. «Passa tutto il turno» salta le altre soste di quel turno: ti fermi comunque per bloccare o per rispondere a una magia
+- Toccando una tua carta in campo la cui abilità adesso non si può usare, c’è scritto perché
+
 ## 0.29.1 · 2026-12-27
 - Le abilità di mana si possono usare a mano quando hai la priorità: sacrificare una Progenie Eldrazi o un Tesoro, TAPpare una terra o una pietra. Tocca la carta e premi «Attiva»; il mana preso si vede in «Mana in riserva». Il pagamento automatico resta
 - Giorno e notte: le carte che si trasformano di notte (lupi mannari e simili, 35 carte) ora cambiano davvero, e un avviso dice quando diventa giorno o notte
