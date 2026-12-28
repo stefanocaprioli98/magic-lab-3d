@@ -2,6 +2,16 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.36.0 · 2026-12-28
+**Fuori dalla finestra**
+- Castello, cappella e villaggio ricostruiti in vera geometria: torri diverse fra loro, mura con merli e contrafforti, tegole e ardesia sotto la neve a chiazze, finestre incassate, ombre proprie a ogni ora. Di notte si accendono portone e finestre
+- Pareti di roccia più dettagliate, sentieri e alberi nel villaggio
+- Monti nitidi su tutta la vista: prima lo erano solo attorno al castello
+
+**Torre di giorno**
+- Tolti gli aloni bianchi sul tavolo, i puntini sul pavimento e la fila di luci in alto sul muro
+- In fondo alla galleria si intravedono la sala e i portali accesi
+
 ## 0.35.0 · 2026-12-28
 **Santuario**
 - Giorno e notte: nel libro delle impostazioni c'è l'interruttore «Segue l'ora». Acceso, la torre segue l'orologio del dispositivo, con alba e tramonto calcolati giorno per giorno. Di norma è spento e resta sempre notte
