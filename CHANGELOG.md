@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.43.1 · 2026-12-28
+**Caricamenti**
+- La versione è centrata sotto «Lab 3D»
+
 ## 0.43.0 · 2026-12-28
 **Caricamenti**
 - Nuova scritta animata: una spada si sguaina dietro il nome e lo illumina passando, in metallo con riflessi che si muovono
