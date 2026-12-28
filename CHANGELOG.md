@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.39.0 · 2026-12-28
+**Santuario**
+- Il paladino sta fermo di guardia a destra della grata: muove solo la testa, in silenzio, per seguire chi passa
+
 ## 0.38.0 · 2026-12-28
 **Santuario**
 - Un paladino dark fantasy monta la guardia davanti alla galleria e segue con lo sguardo chi si avvicina
