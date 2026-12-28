@@ -10,6 +10,7 @@
   Amonkhet: concrete_cat_statue; rock_face_03, medieval_blocks_03, red_sandstone_tiles.
   New Phyrexia: gothic_statue; rock_face_03.
 - Teschio di Innistrad e del tavolo del menu: "Skull" di Vladimir Petkovic (Khronos glTF Sample Assets), CC0 1.0, versione alleggerita.
+- Paladino davanti alla grata: "THE SAVIOR // Dark Fantasy Paladin" di 6 (Atahan.Danaci), https://sketchfab.com/3d-models/the-savior-dark-fantasy-paladin-f6d775c421654b1eb4a4fdd8e7c85959, licenza CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Modificato: alleggerito, normali rifatte, aggiunti scheletro e animazione.
 - Three.js 0.188.0, licenza MIT. Caratteri Cinzel, UnifrakturCook e Almendra, licenza OFL.
 - Città, cattedrale, montagne, draghi, isole, edri, creature, cieli ed effetti: codice nostro. I sigilli e gli emblemi sono disegnati da noi, non sono quelli ufficiali.
 - Carte: immagini da Scryfall, (c) Wizards of the Coast. Progetto non ufficiale.

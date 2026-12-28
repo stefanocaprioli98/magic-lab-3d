@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.38.0 · 2026-12-28
+**Santuario**
+- Un paladino dark fantasy monta la guardia davanti alla galleria e segue con lo sguardo chi si avvicina
+- La grata è chiusa. Quando si va a scegliere l'arena il paladino si fa da parte, la grata si alza e si passa; al ritorno tutto torna al suo posto
+- Le due statue sono oltre le finestre, ai lati della sala
+
 ## 0.37.0 · 2026-12-28
 **Fuori dalla finestra**
 - Drago rifatto da capo: una viverna scura e muscolosa, più grande, con ampie ali color brace dalle dita nodose, vele spinate su collo e coda, corona di corna e un bagliore sotto la gola
