@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.41.1 · 2026-12-28
+**Santuario**
+- Nessun suono andando dal tavolo ai portali e tornando: via catene della grata e passi
+- Le mani tengono i mazzi più inclinati verso chi guarda: le carte si leggono di fronte
+
 ## 0.41.0 · 2026-12-28
 **Santuario**
 - Il corridoio e la sala dei portali si vedono sempre, già illuminati: niente più parti che compaiono strada facendo

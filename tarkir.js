@@ -485,9 +485,6 @@ const SUONI = {
   sconfitta() { accordo([392, 370, 311, 233], 0.36, 1.9, 0.11, { tipo: 'triangle' }); tono(116, 36, 3, 0.36, { t: 1.05, att: 0.05 }); soffio(500, 90, 2.4, 0.18, { t: 1, tipo: 'lowpass' }); },
   scrigno() { for (let i = 0; i < 4; i++) tono(2100 - i * 240, 900, 0.04, 0.05, { t: i * 0.05, tipo: 'square' }); tono(120, 60, 0.16, 0.3, { t: 0.2 }); for (let i = 0; i < 13; i++) { const f = 150 + Math.random() * 130 + i * 9; tono(f, f * (0.8 + Math.random() * 0.5), 0.09, 0.045, { t: 0.3 + i * 0.075 + Math.random() * 0.03, tipo: 'sawtooth' }); } soffio(300, 900, 1.2, 0.12, { t: 0.35, att: 0.5 }); tono(70, 40, 0.4, 0.4, { t: 1.45 }); },
   vento() { soffio(230, 470, 5.5, 0.2, { att: 2.4, q: 1.5 }); soffio(820, 610, 5, 0.03, { att: 2.6, q: 6 }); },
-  grataSu() { for (let i = 0; i < 17; i++) { const t = i * 0.145 + Math.random() * 0.02; tono(1500 + Math.random() * 500, 1100, 0.05, 0.035, { t, tipo: 'square' }); soffio(2600, 1500, 0.06, 0.09, { t: t + 0.02, q: 3 }); } soffio(120, 210, 2.5, 0.34, { att: 0.3, tipo: 'lowpass' }); tono(64, 78, 2.4, 0.1, { att: 0.3, tipo: 'sawtooth' }); tono(110, 50, 0.3, 0.35, { t: 2.45 }); },
-  grataGiu() { for (let i = 0; i < 14; i++) soffio(2900, 1500, 0.05, 0.08, { t: i * i * 0.004 + i * 0.07, q: 3 }); soffio(210, 110, 1.8, 0.3, { att: 0.2, tipo: 'lowpass' }); },
-  orma() { soffio(150, 70, 0.17, 0.2, { att: 0.01, q: 0.8 }); },
   passo() { soffio(240, 820, 0.95, 0.12, { att: 0.45, q: 0.6 }); },
   portale() { soffio(160, 4200, 3.6, 0.32, { att: 2.9 }); tono(55, 220, 3.8, 0.22, { att: 2.6 }); accordo([220, 330, 440, 660], 0.55, 2.4, 0.05, { att: 0.5, tipo: 'triangle' }); } };
 function suono(n, k = 1, dopo = 0) { const C = AU.C; if (!VOL.gioco || !C || C.state != 'running') return; if (dopo) return void setTimeout(() => suono(n, k), dopo * 1000); const t = C.currentTime; if (t - (AU.visto[n] ?? -1) < 0.05) return; AU.visto[n] = t; SUONI[n](k); }
