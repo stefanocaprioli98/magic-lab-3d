@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.42.0 · 2026-12-28
+**Avversario**
+- La CPU gioca meglio: prima di muovere prova le mosse più promettenti in partite immaginate, qualche turno avanti, e tiene quella che va meglio. Vale per magie, attacchi, blocchi e bersagli
+- In quelle prove rimescola i mazzi e la tua mano
+- Quando ci pensa un po' compare «L'avversario riflette…»: al massimo circa 3 secondi per mossa e 9 per turno
+- Tolta la scelta della difficoltà: resta solo la più forte
+
 ## 0.41.2 · 2026-12-28
 **Fluidità**
 - Dopo un rallentamento la nitidezza torna su da sola appena il dispositivo è di nuovo veloce, e il miglioramento viene ricordato: prima restava bassa anche agli avvii successivi
