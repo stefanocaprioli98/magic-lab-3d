@@ -2,6 +2,15 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.43.0 · 2026-12-28
+**Caricamenti**
+- Nuova scritta animata: una spada si sguaina dietro il nome e lo illumina passando, in metallo con riflessi che si muovono
+- La versione si legge lì sotto
+
+**Santuario**
+- Titolo e versione non coprono più il castello: si vedono solo nei caricamenti
+- I fotogrammi al secondo si accendono da «Impostazioni»
+
 ## 0.42.1 · 2026-12-28
 **Santuario**
 - Il cavaliere gira solo l'elmo: colletto, mantello, spalle e corona di spine restano fermi
