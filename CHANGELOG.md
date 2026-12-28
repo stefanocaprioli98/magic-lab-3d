@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.44.0 · 2026-12-28
+**Santuario**
+- Andando verso una finestra il corridoio resta acceso, senza spegnersi di colpo
+- Bracieri, camino, candele e torce si accendono quando fuori è buio, circa mezz'ora dopo il tramonto: prima il castello resta in penombra
+- Alba e tramonto seguono gli orari del Nord Italia, giorno per giorno
+
 ## 0.43.2 · 2026-12-28
 **Caricamenti**
 - Spada, «Magic», «Lab 3D», versione e fiala sono tutti sullo stesso asse
