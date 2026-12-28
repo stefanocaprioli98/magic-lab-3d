@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.42.1 · 2026-12-28
+**Santuario**
+- Il cavaliere gira solo l'elmo: colletto, mantello, spalle e corona di spine restano fermi
+- La grata si alza soltanto con «Scegli l'arena»: resta giù avvicinandosi al cavaliere o alle finestre
+- Finestre senza il quadrifoglio
+
 ## 0.42.0 · 2026-12-28
 **Avversario**
 - La CPU gioca meglio: prima di muovere prova le mosse più promettenti in partite immaginate, qualche turno avanti, e tiene quella che va meglio. Vale per magie, attacchi, blocchi e bersagli
