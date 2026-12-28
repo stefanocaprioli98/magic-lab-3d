@@ -2,6 +2,15 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.41.2 · 2026-12-28
+**Fluidità**
+- Dopo un rallentamento la nitidezza torna su da sola appena il dispositivo è di nuovo veloce, e il miglioramento viene ricordato: prima restava bassa anche agli avvii successivi
+
+**Santuario**
+- Il cavaliere respira: petto e spalle si muovono appena e dall'elmo esce un filo di vapore
+- Toccando il cavaliere ci si avvicina a guardarlo
+- Giorno e notte seguono l'ora già dal primo avvio; dalle impostazioni si può scegliere «Sempre notte»
+
 ## 0.41.1 · 2026-12-28
 **Santuario**
 - Nessun suono andando dal tavolo ai portali e tornando: via catene della grata e passi
