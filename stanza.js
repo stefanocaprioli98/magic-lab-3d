@@ -938,7 +938,7 @@ $('scNuovo').onclick = () => verso('sala'); $('conto').onclick = $('stato').oncl
 /* dove sta la telecamera in ogni punto */
 const dLib = (g, x, y, z, v) => g.localToWorld(v.set(x, y, z));
 /* la vista sui mazzi e la quota del cammino: la stessa altezza dal tavolo fino ai portali, mai sopra QUOTA (dove servirebbe salire di piu' si inclina la vista) */
-const QUOTA = 2.8, sulTavolo = (tv, th, basso) => { const d = max(0.62 / th, 0.49 / (tv * (1 - basso))), u = (basso * 0.82 - 0.02) * d * tv, k = (QUOTA - TOP - 0.3) / Math.hypot(u, d), a = max(INCL - 0.06, k < 1 ? Math.acos(k) - Math.atan2(u, d) : 0), s = Math.sin(a), c = Math.cos(a), y = TOP + 0.3 - u * s, z = 2.435 + u * c; return { y, z, py: y + d * c, pz: z + d * s }; };
+const QUOTA = 2.4, sulTavolo = (tv, th, basso) => { const d = max(0.62 / th, 0.49 / (tv * (1 - basso))), u = (basso * 0.82 - 0.02) * d * tv, k = (QUOTA - TOP - 0.3) / Math.hypot(u, d), a = max(INCL - 0.06, k < 1 ? Math.acos(k) - Math.atan2(u, d) : 0), s = Math.sin(a), c = Math.cos(a), y = TOP + 0.3 - u * s, z = 2.435 + u * c; return { y, z, py: y + d * c, pz: z + d * s }; };
 function punto(p, m) { const tv = Math.tan(cam.fov * PI / 360), th = tv * cam.aspect, basso = Math.min(0.3, 150 / H);
   if (vista == 1) { const q = sulTavolo(tv, th, basso); p.set(0, q.py, q.pz); m.set(0, q.y, q.z); }
   else if (vista == 7) { const d = Math.min(10.2, max(1.3 / th, 3.05 / (tv * (1 - basso * 0.5)))); p.copy(inSala(giroA, RAGGIO - d, sulTavolo(tv, th, basso).py)); m.copy(inSala(giroA, RAGGIO, 1.98 - basso * d * tv * 0.55)); }
