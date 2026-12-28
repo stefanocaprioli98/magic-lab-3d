@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.40.0 · 2026-12-28
+**Santuario**
+- Dal tavolo ai portali la telecamera resta sempre alla stessa altezza: niente più salita e discesa, né dondolio dei passi
+
 ## 0.39.0 · 2026-12-28
 **Santuario**
 - Il paladino sta fermo di guardia a destra della grata: muove solo la testa, in silenzio, per seguire chi passa
