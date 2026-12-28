@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.41.0 · 2026-12-28
+**Santuario**
+- Il corridoio e la sala dei portali si vedono sempre, già illuminati: niente più parti che compaiono strada facendo
+- Di giorno il corridoio è più chiaro, di notte resta in penombra
+- Telecamera ancora più bassa dal tavolo ai portali
+- Il paladino è più alto
+
 ## 0.40.1 · 2026-12-28
 **Santuario**
 - Telecamera più bassa dal tavolo ai portali
