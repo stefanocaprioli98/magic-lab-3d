@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.37.0 · 2026-12-28
+**Fuori dalla finestra**
+- Drago rifatto da capo: una viverna scura e muscolosa, più grande, con ampie ali color brace dalle dita nodose, vele spinate su collo e coda, corona di corna e un bagliore sotto la gola
+- Battito più pesante: le ali si raccolgono in salita, si distendono in discesa e la membrana si gonfia d'aria
+
 ## 0.36.0 · 2026-12-28
 **Fuori dalla finestra**
 - Castello, cappella e villaggio ricostruiti in vera geometria: torri diverse fra loro, mura con merli e contrafforti, tegole e ardesia sotto la neve a chiazze, finestre incassate, ombre proprie a ogni ora. Di notte si accendono portone e finestre

@@ -30,7 +30,8 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Affacciarsi alle finestre: monti, castello, villaggio e neve | fatto (0.18) |
 | Luci vere e camini fuori dalle finestre, disegno più leggero, contatore dei fotogrammi | fatto (0.19) |
 | Un drago in volo fuori dalle finestre, libro delle impostazioni inciso, log dei replay da leggere sul posto | fatti (0.34) |
-| Ciclo giorno e notte con sole e ombre in movimento (si accende nelle impostazioni), neve a momenti, drago rifatto | fatti (0.35) |
+| Ciclo giorno e notte con sole e ombre in movimento (si accende nelle impostazioni), neve a momenti | fatti (0.35) |
+| Drago nuovo: viverna scura con ali color brace e battito realistico | fatto (0.37) |
 | Castello, cappella e villaggio in vera geometria, monti nitidi su tutta la vista, portali visibili in fondo alla galleria di giorno | fatti (0.36) |
 | Campi di gioco scolpiti in ogni arena | fatti (0.13) |
 | Pila spiegata: ordine, effetti, bersagli con le frecce | fatta (0.12) |
