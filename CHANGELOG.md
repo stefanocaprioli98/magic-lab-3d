@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.43.2 · 2026-12-28
+**Caricamenti**
+- Spada, «Magic», «Lab 3D», versione e fiala sono tutti sullo stesso asse
+
+**Santuario**
+- Affacciandosi alla finestra la pietra è nitida e opaca, non più sfocata e lucida
+
 ## 0.43.1 · 2026-12-28
 **Caricamenti**
 - La versione è centrata sotto «Lab 3D»
