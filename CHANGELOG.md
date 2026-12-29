@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.52.0 · 2026-12-30
+- **Punti vita nuovi**: un'ampolla di vetro stretta da artigli di ferro. Il sangue (blu il tuo, rosso quello dell'avversario) scende e risale con le vite e ondeggia quando cambiano
+- **Grammofono «La cassa del re»** accanto al camino: toccalo per scegliere la musica del castello. Ci sono il brano di sempre e i cinque dei duelli, e puoi aggiungere canzoni tue
+- Le canzoni aggiunte restano solo sul tuo dispositivo: non vengono caricate da nessuna parte
+- **Sei bustine nuove**: Teschio delle ombre, Sigillo del mana nero, Drago di fuoco, Albero antico, Orrore, Il drago e le rose
+
 ## 0.51.0 · 2026-12-29
 **Duello**
 - Dopo aver scelto un bersaglio compare la conferma: si può confermare, cambiare bersaglio o, quando la regola lo permette, annullare

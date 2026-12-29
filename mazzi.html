@@ -159,6 +159,18 @@ body:has(#zone.si) #chiede,body:has(#scheda.si) #chiede,body:has(#menu.si) #chie
 
 /* contatore fps in alto a sinistra: le scritte del duello scendono di una riga */
 .fpson #log{margin-top:26px}
+/* punti vita: ampolla di sangue. Il numero sta in b; ::before e' il vetro col liquido (--liv 0..1), ::after l'anello con gli artigli */
+.pv b,#io:not(.poca) b,#opp:not(.poca) b,.pv.poca b{position:relative;isolation:isolate;border:0;background:none;box-shadow:0 3px 14px #000c;color:#fff6e2;font-family:"Times New Roman",Times,serif;font-weight:700;line-height:1;text-shadow:0 0 3px #000,0 1px 3px #000,0 2px 7px #000}
+.pv b::before,.pv b::after{content:"";position:absolute;pointer-events:none}
+.pv b::before{z-index:-2;inset:9%;border-radius:50%;background:url(assets/vita-io.webp) 50% calc(6% + var(--liv,1)*88%)/100% 200% no-repeat,radial-gradient(circle at 50% 40%,#0b0b10,#1a1b24);transition:background-position .9s cubic-bezier(.3,1.5,.5,1)}
+#opp b::before{background-image:url(assets/vita-opp.webp),radial-gradient(circle at 50% 40%,#0b0b10,#1c1518)}
+.pv b::after{z-index:-1;inset:-10%;background:url(assets/vita-cornice.webp) 50%/100% 100% no-repeat}
+.pv.onda b::before{animation:onda 1.1s ease-out}@keyframes onda{0%{transform:none}20%{transform:rotate(13deg)}45%{transform:rotate(-9deg)}70%{transform:rotate(5deg)}100%{transform:none}}
+.pv.oltre b{box-shadow:0 0 16px 3px #ffe2a0b0,0 3px 14px #000c}
+#io.turno:not(.prio):not(.poca) b{box-shadow:0 0 0 3px #7db4ff,0 0 24px 5px #4a90ff}
+#opp.turno:not(.mira):not(.poca) b{box-shadow:0 0 0 3px #ff7a68,0 0 24px 5px #ff4030}
+.pv.poca b{box-shadow:0 0 14px 3px #ff3a20}
+@media(prefers-reduced-motion:reduce){.pv.onda b::before{animation:none}}
 #carico{position:fixed;inset:0;display:grid;place-items:center;background:#150c0e;transition:opacity 1.2s;pointer-events:none;letter-spacing:.1em}</style></head><body><div id="mazzi" class="velo pieno"></div>
 <div id="sala" class="pieno" data-vista="griglia"><header><button id="sIndietro" aria-label="Torna ai mazzi">←</button><input id="sNome" aria-label="Nome del mazzo" maxlength="60"><b id="sTot">0</b><button id="sSalva" class="salva" data-salva>Salva</button><button id="sBuste">Bustine</button><button id="sTavolo">Sul tavolo</button><button id="sAltro">Altro</button><button id="sGioca" class="pr">Usa questo</button></header>
 <nav class="viste" aria-label="Cosa vedere"><button id="vGriglia">Griglia</button><button id="vMazzo">Riepilogo</button><button id="vCarte">+ Aggiungi carte</button></nav>
