@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.47.1 · 2026-12-29
+**Fluidità**
+- Castello molto più leggero sul telefono, anche con la grafica «Alta»: le ombre si ridisegnano solo quando qualcosa si muove
+- Caricamento più rapido: la percentuale non resta più ferma al 90%
+- Con la rete debole le immagini non arrivate si riscaricano da sole: prima la pietra poteva riempirsi di puntini bianchi
+
 ## 0.47.0 · 2026-12-29
 **Castello**
 - Il soffitto della sala è chiuso: volta di pietra con costole e chiave scolpita al posto del foro
