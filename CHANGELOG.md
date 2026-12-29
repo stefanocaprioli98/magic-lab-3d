@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.53.0 · 2026-12-30
+- Bustine tutte nuove: ventotto disegni, ventiquattro scuri e quattro bianchi e oro (Serpe e fiamma, Occhio della luna, Rose nere, Rosa ardente, Rosa di sangue, Serpe del sole, Occhio dell’abisso, Albero delle lanterne, Uroboro, Falena notturna, Teschio d’ariete, Rosa della cattedrale, Rose che sanguinano, Croce di spine, Onda dell’abisso, Rosa d’acqua, Occhio di spine, Albero antico, Montagna di fuoco, Angelo tra le spine, Cuore della foresta, Albero della palude, Corvo, Il vuoto, Rose bianche, Croce d’oro, Cattedrale di luce, Rosa bianca)
+- Le bustine di prima non ci sono più: i mazzi che ne usavano una tornano al dorso classico, finché non ne scegli un’altra
+
 ## 0.52.1 · 2026-12-30
 - Al grammofono resta il brano del castello, «The Menu of Shadows», più le canzoni che aggiungi tu: i brani dei duelli si sentono solo nei duelli
 

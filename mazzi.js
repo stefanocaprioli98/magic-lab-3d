@@ -180,16 +180,16 @@ function ricomponi(u, mis, [nome, costo, cornice, en]) { if (NIT.has(u)) return 
 /* le carte mostrate in grande nella pagina: appena arrivano si scambiano con quella nitida */
 document.addEventListener('load', e => { const i = e.target; if (i.tagName != 'IMG' || !LING.n.size) return; const u = i.src; if (u[0] == 'b' || i.closest('#versioni') || i.clientWidth * devicePixelRatio < (LING.r.has(idStampa(u)) ? 60 : 110)) return; nitida(u).then(async x => { if (x == u) return; const p = new Image(); p.src = x; try { await p.decode(); } catch { return; } if (i.src == u) i.src = x; }); }, true);
 /* ---------- bustine: il dorso scelto per ogni mazzo ----------
-   ARTE['busta:' + id del mazzo] = [bustina, quando]: viaggia con i mazzi, anche nell'account. Disegni in bustine/ (forgia.py, esporta.py).
-   [id, nome, modo dell'animazione (0 = ferma, si muovono solo quelle con gli occhi), colore del bordo]. Una bustina tolta torna al dorso classico */
+   ARTE['busta:' + id del mazzo] = [bustina, quando]: viaggia con i mazzi, anche nell'account. Disegni in bustine/ (nuove.py, esporta.py).
+   [id, nome, modo dell'animazione (0 = ferma: oggi lo sono tutte), colore del bordo]. Una bustina tolta torna al dorso classico */
 const BUSTE_ = [
-  ['drago', 'Occhio del drago', 1, '#1c1210'], ['dragogelo', 'Drago di ghiaccio', 1, '#1c2b3b'], ['nebbia', 'Occhi nella nebbia', 9, '#10131c'], ['teschio', 'Teschio delle ombre', 0, '#090910'], ['mananero', 'Sigillo del mana nero', 0, '#060509'], ['fuoco', 'Drago di fuoco', 0, '#10080c'], ['albero', 'Albero antico', 0, '#070e0c'], ['orrore', 'Orrore', 0, '#1a1a14'], ['rose', 'Il drago e le rose', 0, '#5a1a20'],
-  ['loto', 'Loto nero', 0, '#150c22'], ['lotosangue', 'Loto di sangue', 0, '#1c0a0c'], ['solenero', 'Sole nero', 0, '#0b0812'],
-  ['bosco', 'Bosco delle ombre', 0, '#0d0e16'], ['ossidiana', 'Luna d’ossidiana', 0, '#100c1a'], ['colata', 'Oro versato', 0, '#0c0b0e'], ['agata', 'Agata blu', 0, '#0a1a30'], ['seta', 'Seta cremisi', 0, '#2c060a'], ['prisma', 'Prisma infranto', 0, '#0f1020'],
-  ['fumo', 'Fumi nel buio', 0, '#0a0a10'], ['fili', 'Curve d’oro', 0, '#120c1a'], ['opale', 'Opale', 0, '#1c1a26'], ['grimorio', 'Grimorio', 0, '#2a1710'], ['grimnero', 'Grimorio nero', 0, '#15151a'], ['portone', 'Portone del castello', 0, '#1e130d'],
-  ['maglia', 'Cotta di maglia', 0, '#202126'], ['damasco', 'Acciaio di Damasco', 0, '#26272b'], ['rosone', 'Vetrata', 0, '#17151a'], ['gelo', 'Gelo eterno', 0, '#1d3a54'], ['onde', 'Perla delle onde', 0, '#0d2a30'], ['geode', 'Cuore di ametista', 0, '#211d1e'],
-  ['quercia', 'Quercia millenaria', 0, '#241710'], ['sole', 'Sole di bronzo', 0, '#1a100d'], ['velluto', 'Velluto reale', 0, '#3d0a10'], ['vellutoblu', 'Velluto notturno', 0, '#0c1236'], ['marmo', 'Marmo nero e oro', 0, '#141316'], ['marmobianco', 'Marmo bianco e oro', 0, '#8d8a85'],
-  ['rosa', 'Rosa di sangue', 0, '#141114'], ['piume', 'Piume di corvo', 0, '#141233'], ['scaglie', 'Scaglie d’oro', 0, '#4a2c0e']
+  ['serpefiamma', 'Serpe e fiamma', 0, '#14100a'], ['occhioluna', 'Occhio della luna', 0, '#070d1c'], ['rosenere', 'Rose nere', 0, '#0d0814'], ['rosaardente', 'Rosa ardente', 0, '#160a07'],
+  ['rosasangue', 'Rosa di sangue', 0, '#170607'], ['serpesole', 'Serpe del sole', 0, '#170d06'], ['occhioabisso', 'Occhio dell’abisso', 0, '#0d0a14'], ['alberolanterne', 'Albero delle lanterne', 0, '#081314'],
+  ['uroboro', 'Uroboro', 0, '#120a18'], ['falena', 'Falena notturna', 0, '#0d0814'], ['ariete', 'Teschio d’ariete', 0, '#0e0818'], ['rosacattedrale', 'Rosa della cattedrale', 0, '#180709'],
+  ['rosepiangenti', 'Rose che sanguinano', 0, '#140809'], ['crocespine', 'Croce di spine', 0, '#120809'], ['ondabisso', 'Onda dell’abisso', 0, '#070e1a'], ['rosaacqua', 'Rosa d’acqua', 0, '#070c14'],
+  ['occhiospine', 'Occhio di spine', 0, '#0d0814'], ['querciantica', 'Albero antico', 0, '#0c120b'], ['montefuoco', 'Montagna di fuoco', 0, '#180606'], ['angelo', 'Angelo tra le spine', 0, '#12100c'],
+  ['cuoreforesta', 'Cuore della foresta', 0, '#0b120a'], ['alberopalude', 'Albero della palude', 0, '#0c0e0c'], ['corvo', 'Corvo', 0, '#0c0c0d'], ['vuoto', 'Il vuoto', 0, '#0a0a0c'],
+  ['rosebianche', 'Rose bianche', 0, '#a98a4a'], ['crocedoro', 'Croce d’oro', 0, '#a98a4a'], ['cattedrale', 'Cattedrale di luce', 0, '#a98a4a'], ['rosabianca', 'Rosa bianca', 0, '#a98a4a']
 ].map(([id, nome, modo, bordo]) => ({ id, nome, modo, bordo })), bustaDi = m => { const k = m && ARTE['busta:' + m.id]?.[0]; return BUSTE_.find(b => b.id == k) || null; };
 function mettiBusta(id, k) { ARTE['busta:' + id] = [k, Date.now()]; chiudiCassetto(); } const copiaBusta = (da, a) => { const k = ARTE['busta:' + da]?.[0]; if (k) mettiBusta(a, k); };
 /* le animazioni: busta() dà colore, luce e punto del rilievo. Lo stesso testo serve alle carte in partita e alle anteprime. bT tempo, bS seme della carta, bG bagliore (alfa = fase), bO iride. Misure in millimetri: la carta è 63 x 88 */
