@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.47.0 · 2026-12-29
+**Castello**
+- Il soffitto della sala è chiuso: volta di pietra con costole e chiave scolpita al posto del foro
+- Un grande lampadario di ferro battuto, con diciotto candele sempre accese, illumina la sala dall'alto
+
 ## 0.46.1 · 2026-12-29
 **Castello**
 - Tornando da mazzi, replay e camino la luce non si abbassa più: ogni zona ha le sue lampade, sempre accese
