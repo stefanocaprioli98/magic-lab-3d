@@ -2,6 +2,16 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.44.3 · 2026-12-29
+**Carte**
+- «Avversario bersaglio»: Bearer of Silence, Cloak and Dagger, Din of the Fireherd, Assassin Gauntlet, Baleful Stare, Withering Gaze, Thought Distortion, Quick Draw e Mirror Universe Intrusion non fanno più scegliere te stesso
+- Sky Swallower cede davvero i tuoi permanenti, Balance of Power fa pescare, Descendant of Masumaro conta la mano dell'avversario
+- Axebane Ferox ha la sua protezione (Ward) e Urgent Necropsy fa pagare le prove
+
+**Partita**
+- Collect Evidence: puoi scegliere tutte le carte del cimitero che vuoi, e il titolo dice quanto valore di mana serve
+- «Annulla» anche mentre scegli le carte per pagare il costo di una magia: se cambi idea la magia torna in mano
+
 ## 0.44.2 · 2026-12-29
 **Carte**
 - Reality Smasher non ti fa più scartare una carta quando il bersaglio lo scegli tu: vale solo per le magie dell'avversario
