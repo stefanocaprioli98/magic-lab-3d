@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.50.2 · 2026-12-29
+**Bustine**
+- Ogni bustina ha un contorno scuro con un filo chiaro: le carte coperte in mano si distinguono e si contano bene, anche da lontano
+
 ## 0.50.1 · 2026-12-29
 - Contatore degli fps in alto a sinistra, nel castello e in duello
 
