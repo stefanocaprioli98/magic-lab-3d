@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.50.4 · 2026-12-29
+**Amici**
+- In cima al menu «Amici» si sceglie il proprio stato: «Online» o «Nascosto». Da nascosti si vedono gli amici, ma per loro si risulta offline. Vale su tutti i propri dispositivi, finché non si cambia
+
 ## 0.50.3 · 2026-12-29
 **Amici**
 - Più chiaro il primo passo: si sceglie il proprio nome, e un codice non viene più accettato come nome
