@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.46.1 · 2026-12-29
+**Castello**
+- Tornando da mazzi, replay e camino la luce non si abbassa più: ogni zona ha le sue lampade, sempre accese
+
 ## 0.46.0 · 2026-12-29
 **Castello**
 - Drago nuovo fuori dalle finestre: squame, corna e ali vere, occhi accesi, battito che parte dalla spalla e arriva alle dita, coda che ondeggia
