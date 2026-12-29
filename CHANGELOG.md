@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.44.1 · 2026-12-29
+**Partita**
+- Con più di 12 permanenti ora si possono scegliere tutti: Vraska, regina Golgari (+2) e le altre carte che fanno sacrificare o scegliere qualcosa in campo ne lasciavano fuori alcuni
+- Lo stesso vale per i costi (sacrificare una creatura, esiliare carte dal cimitero) e per chi cerca più carte insieme nel mazzo, come Primeval Titan e Scapeshift
+
 ## 0.44.0 · 2026-12-28
 **Santuario**
 - Andando verso una finestra il corridoio resta acceso, senza spegnersi di colpo
