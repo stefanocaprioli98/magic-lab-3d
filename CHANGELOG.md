@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.50.6 · 2026-12-29
+**Amici**
+- Sul telefono il menu «Amici» è molto più piccolo
+
 ## 0.50.5 · 2026-12-29
 **Amici**
 - Il menu «Amici» mostra solo chi è online e chi no, più le richieste da accettare
