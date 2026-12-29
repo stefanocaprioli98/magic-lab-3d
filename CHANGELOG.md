@@ -2,6 +2,20 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.51.0 · 2026-12-29
+**Duello**
+- Dopo aver scelto un bersaglio compare la conferma: si può confermare, cambiare bersaglio o, quando la regola lo permette, annullare
+- Cimitero ed esilio si vedono in campo, uno accanto all'altro, con il numero di carte: toccandoli si aprono
+- Le carte in pila stanno una accanto all'altra, da sinistra nell'ordine in cui si risolvono (1° è la prima)
+- Se l'avversario lancia una magia e hai un'istantanea in mano che non puoi usare, il gioco dice perché passa oltre
+- Una creatura che muore ma finisce in esilio (Anger of the Gods) ora è scritta «va in esilio», non «va distrutta»
+- «Passa tutto il turno» si interrompe se l'avversario mette in campo una carta nuova a cui puoi rispondere: prima saltava anche quella
+
+**Bustine**
+- Un elenco solo, senza più la divisione fra ferme e animate
+- Cinque nuove: Loto nero, Loto di sangue, Sole nero, Bosco delle ombre e Luna d'ossidiana
+- Tolte le animate, tranne quelle con gli occhi (i due draghi e Occhi nella nebbia). Un mazzo che usava una bustina tolta torna al dorso classico
+
 ## 0.50.6 · 2026-12-29
 **Amici**
 - Sul telefono il menu «Amici» è molto più piccolo
