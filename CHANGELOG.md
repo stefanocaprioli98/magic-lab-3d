@@ -2,6 +2,14 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.48.0 · 2026-12-29
+**Bustine**
+- Ogni mazzo può avere la sua bustina: si sceglie dal tasto «Bustine» mentre lo si modifica
+- 25 ferme: astratte (oro versato, agata, seta, prisma, opale…), cuoio, ferro, velluto, marmo, ghiaccio, vetrata e altre, più il dorso classico
+- 19 animate: astratte (inchiostro e oro, fuoco, acqua, metalli fusi, aurora, nebulosa, energia, caleidoscopio), draghi che guardano e sbattono le palpebre, lava, tempesta, neve, rune, eclissi, nebbia, un portale e un orologio
+- In partita si vedono sul mazzo e sulla mano di chi le ha, tu e l'avversario; un mazzo senza bustina tiene il dorso classico
+- La scelta si salva col mazzo, anche nell'account
+
 ## 0.47.2 · 2026-12-29
 **Fluidità**
 - Duelli più leggeri sul telefono in tutte le arene, anche con la grafica «Alta»: ombre rifatte solo quando serve e modelli dello sfondo più semplici
