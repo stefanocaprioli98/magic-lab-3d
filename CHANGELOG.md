@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.52.1 · 2026-12-30
+- Al grammofono resta il brano del castello, «The Menu of Shadows», più le canzoni che aggiungi tu: i brani dei duelli si sentono solo nei duelli
+
 ## 0.52.0 · 2026-12-30
 - **Punti vita nuovi**: un'ampolla di vetro stretta da artigli di ferro. Il sangue (blu il tuo, rosso quello dell'avversario) scende e risale con le vite e ondeggia quando cambiano
 - **Grammofono «La cassa del re»** accanto al camino: toccalo per scegliere la musica del castello. Ci sono il brano di sempre e i cinque dei duelli, e puoi aggiungere canzoni tue
