@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.50.1 · 2026-12-29
+- Contatore degli fps in alto a sinistra, nel castello e in duello
+
 ## 0.50.0 · 2026-12-29
 **Amici**
 - Tasto «Amici» nel castello, sotto l'account: apre un piccolo menu con chi è online e chi è offline
