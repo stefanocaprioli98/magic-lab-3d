@@ -50,6 +50,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 - Durante il duello: «2x» raddoppia la velocità, «Cronologia» elenca le mosse turno per turno, «Musica ON/OFF» accende o spegne la musica, ⏮ e ⏭ cambiano brano. Il menu ☰ ha «Musica e volumi» (con il titolo e la barra per spostarsi nel brano), «Termina duello» e «Torna alla home». Sul telefono tutti questi tasti stanno dentro il menu ☰.
 - Lingua delle carte: italiano o inglese, dalle impostazioni o dal menu ☰ del duello. Nomi, testi e immagini italiani vengono da [Scryfall](https://scryfall.com); le regole girano sempre in inglese dietro le quinte. Circa il 93% delle carte Modern ha una scansione italiana, ma una metà è sfocata: per queste e per quasi tutte quelle senza scansione il gioco ricompone la carta sulla stampa inglese con nome, tipo e testo italiani.
 - Per avvicinarti al tavolo usa la rotella, due dita, il doppio tocco o i tasti + e −. Con il mouse, passa su una carta per leggerla in grande.
+- I planeswalker entrano da un portale che cambia col colore della carta. Per accorciare la scena tocca il tavolo.
 - «Danno possibile», sul tavolo, dice quanto danno faresti attaccando in questo turno se l'avversario non bloccasse.
 - La barra in alto mostra la fase del turno, con il nome inglese: toccala per la spiegazione.
 - Le carte che puoi usare si illuminano: toccane una e accanto compaiono i tasti («Lancia», «Attiva»…), oppure trascinala dalla mano al tavolo. Per leggerla in grande tieni premuto, o tocca «Leggi la carta». Se il costo ha una X, il valore lo scegli tu.

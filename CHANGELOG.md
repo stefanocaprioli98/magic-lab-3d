@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.49.0 · 2026-12-29
+**Planeswalker**
+- Quando entra un planeswalker il tavolo si apre in un portale, la carta sale, si mostra col suo nome e si schianta al suo posto. Vale per te, per l'avversario e nei replay
+- Un portale diverso per colore: rosso, cratere di lava; blu, ghiaccio spaccato e gorgo; bianco, sigillo d'oro che si apre; nero, squarcio senza fondo con tentacoli; verde, tana di radici; incolore, tavolo che si scompone in blocchi
+- Con più colori si mescolano: il portale di uno, luce e scintille anche dell'altro
+- Ogni portale ha i suoi suoni. Un tocco sul tavolo salta allo schianto, e con «2x» dura la metà
+
 ## 0.48.0 · 2026-12-29
 **Bustine**
 - Ogni mazzo può avere la sua bustina: si sceglie dal tasto «Bustine» mentre lo si modifica
