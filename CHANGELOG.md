@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.54.1 · 2026-12-30
+
+- La cornice delle bustine è nera, con un filo sottile color grafite al posto di quello chiaro.
+
 ## 0.54.0 · 2026-12-30
 - Bustine olografiche: nella schermata delle bustine c'è l'interruttore «Holo», da scegliere mazzo per mazzo. I riflessi colorati scorrono sulle linee e sulle parti chiare quando la carta si inclina; il nero resta nero
 
