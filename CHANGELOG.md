@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.45.0 · 2026-12-29
+**Castello**
+- Atmosfera nuova: pietra scura e bagnata, ombre profonde, ragnatele attorno alle colonne e foschia davanti alle finestre
+- La luce entra solo da dove si trova davvero il sole: raggi morbidi, caldi all'alba e al tramonto, velati quando nevica
+- Tavolo: sangue sulla pietra, candelabri con la cera colata, mozziconi di candela e un libro antico
+- Le candele sono sempre accese; di notte i bracieri ardono bassi e la stanza vive della loro luce
+
 ## 0.44.3 · 2026-12-29
 **Carte**
 - «Avversario bersaglio»: Bearer of Silence, Cloak and Dagger, Din of the Fireherd, Assassin Gauntlet, Baleful Stare, Withering Gaze, Thought Distortion, Quick Draw e Mirror Universe Intrusion non fanno più scegliere te stesso
