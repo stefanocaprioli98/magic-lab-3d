@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.50.5 · 2026-12-29
+**Amici**
+- Il menu «Amici» mostra solo chi è online e chi no, più le richieste da accettare
+- Tutto il resto è dentro l'ingranaggio: «Imposta stato» (Online o Nascosto), il tuo codice, aggiungere o togliere un amico, cambiare soprannome. Da nascosti lo si legge accanto al titolo
+
 ## 0.50.4 · 2026-12-29
 **Amici**
 - In cima al menu «Amici» si sceglie il proprio stato: «Online» o «Nascosto». Da nascosti si vedono gli amici, ma per loro si risulta offline. Vale su tutti i propri dispositivi, finché non si cambia
