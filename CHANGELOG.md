@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.45.1 · 2026-12-29
+**Castello**
+- La luce è la stessa in tutta la stanza: passando fra tavolo, mazzi, replay e camino non cambia più di colpo
+- Anche le candele dello scrigno e dello scaffale restano accese di giorno
+
 ## 0.45.0 · 2026-12-29
 **Castello**
 - Atmosfera nuova: pietra scura e bagnata, ombre profonde, ragnatele attorno alle colonne e foschia davanti alle finestre
