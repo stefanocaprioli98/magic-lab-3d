@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.50.0 · 2026-12-29
+**Amici**
+- Tasto «Amici» nel castello, sotto l'account: apre un piccolo menu con chi è online e chi è offline
+- Ci si aggiunge con un codice, e l'altro deve accettare. Una richiesta in attesa si vede dal numero sul tasto
+- Ognuno sceglie il soprannome che vedono gli amici: l'email resta nascosta
+- In duello il tasto non c'è, ma per gli amici si risulta online
+
 ## 0.49.0 · 2026-12-29
 **Planeswalker**
 - Quando entra un planeswalker il tavolo si apre in un portale, la carta sale, si mostra col suo nome e si schianta al suo posto. Vale per te, per l'avversario e nei replay

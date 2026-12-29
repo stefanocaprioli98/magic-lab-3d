@@ -40,6 +40,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 | Segnalini a numero, dorso ufficiale, colori del turno | fatti (0.11.1) |
 | Replay dei duelli negli specchi della libreria, mazzi nello scrigno | fatti (0.16) |
 | Coppia di mazzi della sfida sincronizzata con l'account | fatta (0.16) |
+| Amici con codice e richiesta, online e offline | fatto (0.50) |
 | Carte da inclinare con il dito, menu più leggero sul telefono | fatti (0.16) |
 | Uso offline | da fare |
 
@@ -61,6 +62,7 @@ Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 ## Account e dati
 - L'accesso usa lo stesso account di Duelist Lab 3D (Firebase). La registrazione libera non c'è: gli account li crea chi gestisce il progetto dalla console Firebase (Authentication → Users → Add user). Per impedirla anche fuori dal sito, in Authentication → Settings → User actions va tolta la spunta a «Enable create (sign-up)».
 - Con l'account si sincronizzano i mazzi, le versioni delle carte e i due mazzi scelti per la sfida: tra due dispositivi vale la scelta più recente. I replay restano sul dispositivo.
+- Amici: solo chi sceglie un soprannome compare, e solo agli amici accettati. Nel database stanno soprannome, codice e ora dell'ultimo segnale (raccolte `mlabCodici`, `mlabPresenza`, `mlabLegami`); servono le regole di Firestore per queste tre raccolte.
 - I mazzi stanno nella sezione `users/<id utente>/mlab`, separata dai dati di Duelist Lab.
 - Le password le gestisce Firebase: il sito non le salva e non sono in questo repository.
 - I valori `FIREBASE` nei file delle arene identificano il progetto e sono pubblici per natura: la protezione dei dati sta nelle regole di Firestore.
