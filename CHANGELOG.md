@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.50.3 · 2026-12-29
+**Amici**
+- Più chiaro il primo passo: si sceglie il proprio nome, e un codice non viene più accettato come nome
+
 ## 0.50.2 · 2026-12-29
 **Bustine**
 - Ogni bustina ha un contorno scuro con un filo chiaro: le carte coperte in mano si distinguono e si contano bene, anche da lontano
