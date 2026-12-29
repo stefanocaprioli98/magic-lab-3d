@@ -2,6 +2,17 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.44.2 · 2026-12-29
+**Carte**
+- Reality Smasher non ti fa più scartare una carta quando il bersaglio lo scegli tu: vale solo per le magie dell'avversario
+- Reality Smasher, Frost Titan, Unsettled Mariner, Kira, Diffusion Sliver e altre: chi le prende di mira e non paga si vede davvero neutralizzare la magia o l'abilità, prima passava sempre
+- Kaalia of the Vast: l'abilità scatta solo se attacca un avversario, non un suo planeswalker
+- Detention Vortex può incantare solo permanenti non terra
+
+**Partita**
+- Avviando un duello mentre un altro si sta ancora caricando non compare più «Partita interrotta»
+- Atraxa, Grand Unifier e simili: «Conferma» si accende solo se le carte scelte sono di tipi diversi
+
 ## 0.44.1 · 2026-12-29
 **Partita**
 - Con più di 12 permanenti ora si possono scegliere tutti: Vraska, regina Golgari (+2) e le altre carte che fanno sacrificare o scegliere qualcosa in campo ne lasciavano fuori alcuni
