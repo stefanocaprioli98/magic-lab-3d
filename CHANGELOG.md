@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.47.2 · 2026-12-29
+**Fluidità**
+- Duelli più leggeri sul telefono in tutte le arene, anche con la grafica «Alta»: ombre rifatte solo quando serve e modelli dello sfondo più semplici
+- Innistrad: tre lanterne facevano disegnare tutta la scena due volte
+- Ravnica e Kamigawa: i riflessi a terra e sull'acqua costano la metà
+
 ## 0.47.1 · 2026-12-29
 **Fluidità**
 - Castello molto più leggero sul telefono, anche con la grafica «Alta»: le ombre si ridisegnano solo quando qualcosa si muove
