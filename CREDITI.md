@@ -85,6 +85,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ## Musica
-- «The Menu of Shadows» (`assets/musica/menu.mp3`): brano dell'autore del progetto, creato con Suno.
+- «The Menu of Shadows» (`assets/musica/menu.mp3`) e «Menu of the Damned» (`assets/musica/menu-2.mp3`): brani dell'autore del progetto, creati con Suno.
 - Musica dei duelli: «The Omen of Steel», «The Clash of Iron and Shadow», «The Weight of Silence», «The Charge of the Unbroken», «Ritual of the Stone Hall» (`assets/musica/duello-1…5.mp3`): brani dell'autore del progetto, creati con Suno.
 - Effetti sonori: generati dal browser, senza file esterni.

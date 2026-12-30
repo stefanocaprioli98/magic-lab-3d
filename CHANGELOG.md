@@ -2,6 +2,9 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.55.0 · 2026-12-30
+- Al grammofono c'è un secondo brano del castello, «Menu of the Damned»: si sceglie dall'elenco e la scelta resta salvata. Il brano di partenza è sempre «The Menu of Shadows»
+
 ## 0.54.1 · 2026-12-30
 
 - La cornice delle bustine è nera, con un filo sottile color grafite al posto di quello chiaro.
