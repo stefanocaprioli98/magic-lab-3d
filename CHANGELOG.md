@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.56.0 · 2026-12-30
+**Avversario**
+- La CPU non spreca più le istantanee che fanno danno, come Lightning Bolt: ai tuoi punti vita le tira solo se con quelle che ha in mano può vincere subito
+- Le tiene per le tue creature: colpisce chi attacca, risponde se ne potenzi una, oppure aspetta la fine del tuo turno. Sceglie la più pericolosa fra quelle che può uccidere
+
 ## 0.55.0 · 2026-12-30
 - Al grammofono c'è un secondo brano del castello, «Menu of the Damned»: si sceglie dall'elenco e la scelta resta salvata. Il brano di partenza è sempre «The Menu of Shadows»
 
