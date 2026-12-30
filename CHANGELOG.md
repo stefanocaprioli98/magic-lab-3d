@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.57.0 · 2026-12-30
+**Natale nel castello**, fino al 7 gennaio: poi gli addobbi spariscono da soli
+- Il paladino di guardia porta un cappello di Natale di stoffa, con il bordo e il pompon di pelliccia, che si muove con la testa
+- Sotto la finestra a sinistra c'è l'abete, con lucine, palle di vetro, fili di perle, la stella e i regali
+- Ghirlande illuminate attorno alla grata e sul camino, agrifoglio e bastoncini di zucchero sul tavolo
+
 ## 0.55.0 · 2026-12-30
 - Al grammofono c'è un secondo brano del castello, «Menu of the Damned»: si sceglie dall'elenco e la scelta resta salvata. Il brano di partenza è sempre «The Menu of Shadows»
 
