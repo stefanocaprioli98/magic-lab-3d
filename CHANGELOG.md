@@ -2,16 +2,17 @@
 
 Ogni versione pubblicata di Magic Lab 3D, dalla più recente.
 
+## 0.58.0 · 2026-12-30
+**Avversario**
+- La CPU non spreca più le istantanee che fanno danno, come Lightning Bolt: nei primi quattro turni non te le tira ai punti vita, a meno che con quelle che ha in mano possa vincere subito
+- Le tiene per le tue creature: colpisce chi attacca, risponde se ne potenzi una, toglie di mezzo un difensore prima di attaccare, oppure aspetta la fine del tuo turno. Sceglie la più pericolosa fra quelle che può uccidere
+- Dal quinto turno può mirare a te alla fine del tuo turno, se non ha creature da uccidere e hai poche vite o lei ha troppe carte in mano
+
 ## 0.57.0 · 2026-12-30
 **Natale nel castello**, fino al 7 gennaio: poi gli addobbi spariscono da soli
 - Il paladino di guardia porta un cappello di Natale di stoffa, con il bordo e il pompon di pelliccia, che si muove con la testa
 - Sotto la finestra a sinistra c'è l'abete, con lucine, palle di vetro, fili di perle, la stella e i regali
 - Ghirlande illuminate attorno alla grata e sul camino, agrifoglio e bastoncini di zucchero sul tavolo
-
-## 0.56.0 · 2026-12-30
-**Avversario**
-- La CPU non spreca più le istantanee che fanno danno, come Lightning Bolt: ai tuoi punti vita le tira solo se con quelle che ha in mano può vincere subito
-- Le tiene per le tue creature: colpisce chi attacca, risponde se ne potenzi una, oppure aspetta la fine del tuo turno. Sceglie la più pericolosa fra quelle che può uccidere
 
 ## 0.55.0 · 2026-12-30
 - Al grammofono c'è un secondo brano del castello, «Menu of the Damned»: si sceglie dall'elenco e la scelta resta salvata. Il brano di partenza è sempre «The Menu of Shadows»
