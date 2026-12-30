@@ -84,6 +84,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+## Natale
+- Tela del cappello (`assets/natale-tela.webp`): dal modello «Toy Car» dei glTF Sample Assets di Khronos, licenza CC0 1.0. Convertita in grigio e schiarita.
+- Rilievo della lana (`assets/natale-lana_nor_gl.webp`): dal modello «Sheen Chair» dei glTF Sample Assets di Khronos, © 2020 Wayfair, LLC, licenza CC0 1.0. Ridotta a 512 pixel.
+- Tutto il resto (abete, ghirlande, regali, agrifoglio, dolci) è generato dal codice in `natale.js`.
+
 ## Musica
 - «The Menu of Shadows» (`assets/musica/menu.mp3`) e «Menu of the Damned» (`assets/musica/menu-2.mp3`): brani dell'autore del progetto, creati con Suno.
 - Musica dei duelli: «The Omen of Steel», «The Clash of Iron and Shadow», «The Weight of Silence», «The Charge of the Unbroken», «Ritual of the Stone Hall» (`assets/musica/duello-1…5.mp3`): brani dell'autore del progetto, creati con Suno.

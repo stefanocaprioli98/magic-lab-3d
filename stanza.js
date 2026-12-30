@@ -1491,6 +1491,8 @@ function ciclo(ora) {
 misura(); scegli(sel); aggiorna(0.016, 1); if (vert) { giro = ang(sel); inVerticale(giro, posa.p, posa.m); }
 Promise.all(attese).then(async () => { TEMPO_('attese'); snellisci(); TEMPO_('snellisci'); FIALA.va(0.7); await new Promise(r => setTimeout(r, 60));
   for (const g of [LIB, CAM, COPER, RAST, SCR, GAL, SALA, GRATA, ...FINE]) fondi(g); GRATA.userData.vivo = GAL.userData.vivo = SALA.userData.vivo = LIB.userData.vivo = CAM.userData.vivo = SCR.userData.vivo = true; fondi(S); TEMPO_("fondi");
+  /* Natale: fino al 7 gennaio compreso, poi il file non si scarica nemmeno. Per provare: ?natale=1 lo accende, ?natale=0 lo spegne */
+  { const q = new URLSearchParams(location.search).get('natale'); if (q ? q != '0' : new Date() < new Date(2027, 0, 8)) try { const N = await (await import('./natale.js')).addobba({ S, CAM, PAL, fondi, leggero: mobile || GRAF == 'leggera' }); anim.push(() => N.passo(cam)); } catch (e) { console.warn('natale', e); } }
   await compila_(); TEMPO_("riflessi"); SALA.visible = false; const e = pm.fromScene(S, 0.02, 0.1, 60, { size: 128, position: new V3(0, 2.4, 3.4) }); S.environment = e.texture; S.environmentIntensity = 0.5; nero_.dispose(); S.userData.pm = pm;
   window.LAB = { posa, scegli, vista: v => { vista = v; }, volo: v => { volo = v; }, S, cam, R, PORTALI, comp, GAL, SALA }; await scalda(); window.pronto = true; prepara(); daHash(); if (UID) setTimeout(avviaConto, 1200); FIALA.fine(); requestAnimationFrame(ciclo);
 }).catch(e => { console.error(e); FIALA.errore('Non riesco a caricare la stanza: ' + e.message); });
